@@ -1,0 +1,3264 @@
+{
+  "schema_version": "ir.v2",
+  "metadata": {
+    "filename": "Promyse Ferguson Final.pptx",
+    "title": "KBR - 16x9 Presentation Template",
+    "author": "Promyse Ferguson",
+    "author_source": "slide_presenter",
+    "created": "2025-01-06 22:25:21",
+    "modified": "2026-08-29 23:10:30",
+    "slide_count": 18
+  },
+  "slides": [
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_1",
+      "slide_index": 1,
+      "layout_name": "1_Title Slide - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_1_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "CENTER_TITLE (3)",
+          "left": 419075.0,
+          "top": 750197.0,
+          "width": 6619881.0,
+          "height": 1954090.0,
+          "z_order": 0,
+          "text": "RATLab DevSecOps",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "RATLab",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                },
+                {
+                  "text": " ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                },
+                {
+                  "text": "DevSecOps",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_1_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "SUBTITLE (4)",
+          "left": 419073.0,
+          "top": 2872059.0,
+          "width": 5045081.0,
+          "height": 953702.0,
+          "z_order": 1,
+          "text": "Presented by Promyse Ferguson | August 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Presented by Promyse Ferguson | August 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_1_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 4536178.0,
+          "top": -981.0,
+          "width": 7653017.0,
+          "height": 6862398.0,
+          "z_order": 2
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_1_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8915246.0,
+          "top": 6408461.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_1_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "1",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_1_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "National Security Solutions Internship | 2025",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2025",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_2",
+      "slide_index": 2,
+      "layout_name": "Agenda - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_2_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1186961.0,
+          "width": 2425144.0,
+          "height": 483577.0,
+          "z_order": 0,
+          "text": "Agenda",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Agenda",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_2_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_2_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_2_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_2_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4083436.0,
+          "top": 693186.0,
+          "width": 7224820.0,
+          "height": 4929139.0,
+          "z_order": 4,
+          "text": "Introduction\nAbout Me\nPurpose\nProject Summary & Objectives\nProblem Summary \nBackground\nVirtualization, Containers, K8s\nProject Details\nCI/CD Pipeline\nWhat is Nix? \nNix custom build chain\nDeveloper Interface\nCluster Networking\nClosing\nFuture Implementation\nQuestions",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "About Me",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Purpose",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Summary & Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Problem Summary ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Background",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "V",
+              "runs": [
+                {
+                  "text": "Virtualization, Containers, K8s",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Details",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "CI/CD Pipeline",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "W",
+              "runs": [
+                {
+                  "text": "What is Nix? ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "Nix custom build chain",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Developer Interface",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Cluster Networking",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Closing",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "F",
+              "runs": [
+                {
+                  "text": "Future Implementation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_2_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 459146.0,
+          "top": 1754925.0,
+          "width": 2433524.0,
+          "height": 1115459.0,
+          "z_order": 5,
+          "text": "8/6/2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "8/6/2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_3",
+      "slide_index": 3,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_3_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Introduction",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_3_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_3_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_3_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "3",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_3_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 457200.0,
+          "top": 947057.0,
+          "width": 7206342.0,
+          "height": 5050970.0,
+          "z_order": 4
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_3_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8714232.0,
+          "top": 924561.0,
+          "width": 2868051.0,
+          "height": 1911557.0,
+          "z_order": 5,
+          "image_id": "Promyse Ferguson Final.pptx_slide_3_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_3_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8414768.0,
+          "top": 2925608.0,
+          "width": 3320509.0,
+          "height": 3210781.0,
+          "z_order": 6,
+          "image_id": "Promyse Ferguson Final.pptx_slide_3_shape_6_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_4",
+      "slide_index": 4,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_4_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459145.0,
+          "top": 1784150.0,
+          "width": 5046505.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "Project Summary & Objectives",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Summary & Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_4_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_4_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_4_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "4",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_5",
+      "slide_index": 5,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_5_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Project Summary",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Summary",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_5_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 456723.0,
+          "top": 963599.0,
+          "width": 11278551.0,
+          "height": 5172789.0,
+          "z_order": 1,
+          "text": "Problem statement\nRATLab is an unclassified testing facility focused on \nhigh-fidelity, hardware-in-the-loop\ncommunications, and networking \nAI/LLM evaluations\nThe Lab does not currently support containerized or \u201ccloud-native\u201d workloads\n\nProject Objectives\nDevelop a streamlined local CI/CD pipeline that enables reusability, portability, and security \nAbstract development teams from managing server-side infrastructure",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Problem statement",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "RATLab",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " is an unclassified testing facility focused on ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "h",
+              "runs": [
+                {
+                  "text": "high-fidelity, hardware-in-the-loop",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "c",
+              "runs": [
+                {
+                  "text": "communications, and networking ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "AI/LLM evaluations",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "T",
+              "runs": [
+                {
+                  "text": "The Lab does not currently support containerized or \u201ccloud-native\u201d workloads",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Project Objectives",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Develop a streamlined local CI/CD pipeline that enables reusability, portability, and security ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Abstract development teams from managing server-side infrastructure",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_5_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_5_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_5_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "5",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_5_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7670466.0,
+          "top": 840015.0,
+          "width": 3911817.0,
+          "height": 2053705.0,
+          "z_order": 5,
+          "image_id": "Promyse Ferguson Final.pptx_slide_5_shape_5_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_6",
+      "slide_index": 6,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_6_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459145.0,
+          "top": 1784150.0,
+          "width": 5046505.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "Background",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Background",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_6_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_6_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_6_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "6",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_7",
+      "slide_index": 7,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Virtualization, Containers, K8s",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Virtualization, Containers, K8s",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "7",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 273844.0,
+          "top": 3429000.0,
+          "width": 4999865.0,
+          "height": 2531533.0,
+          "z_order": 4
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 188979.0,
+          "top": 1019539.0,
+          "width": 3877056.0,
+          "height": 1844608.0,
+          "z_order": 5,
+          "text": "Virtualization era\nProvides isolation between resources running\nRun multiple machines on a single physical host",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Virtualization era",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Provides isolation between resources running",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Run multiple machines on a single physical host",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": " ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_6",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 4690872.0,
+          "top": 1019539.0,
+          "width": 3877056.0,
+          "height": 1290610.0,
+          "z_order": 6,
+          "text": "Containerization era \nLike VMs but with relaxed isolation properties, shared kernel \nAgile creation and deployment",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Containerization era ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Like VMs but with relaxed isolation properties, shared kernel ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Agile creation and deployment",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_7",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 8677656.0,
+          "top": 1019539.0,
+          "width": 3178654.0,
+          "height": 1567609.0,
+          "z_order": 7,
+          "text": "Orchestration era\nSchedules containers across nodes \nSelf-heals, scales, networks them",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Orchestration era",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Schedules containers across nodes ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Self-heals, scales, networks them ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_7_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6536698.0,
+          "top": 3429000.0,
+          "width": 4916307.0,
+          "height": 2458154.0,
+          "z_order": 8,
+          "image_id": "Promyse Ferguson Final.pptx_slide_7_shape_8_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_8",
+      "slide_index": 8,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_8_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459146.0,
+          "top": 1784150.0,
+          "width": 4613598.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "Project Details",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Details",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_8_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_8_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_8_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "8",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_9",
+      "slide_index": 9,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_9_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Pipeline Overview",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Pipeline Overview",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_9_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_9_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_9_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "9",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_9_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 1703169.0,
+          "top": 745400.0,
+          "width": 8134984.0,
+          "height": 5172075.0,
+          "z_order": 4
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_10",
+      "slide_index": 10,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Nix",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Nix",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "10",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 381003.0,
+          "top": 987552.0,
+          "width": 4264149.0,
+          "height": 2111347.0,
+          "z_order": 4,
+          "text": "What is Nix ? \nAn OS, package manager, build system, and more\nAll software exist in a graph of dependencies \nNix defines dependency graphs explicitly",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "What is Nix ? ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "An OS, package manager, build system, and more",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "All software exist in a graph of dependencies ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "Nix defines dependency graphs explicitly",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 335381.0,
+          "top": 2989147.0,
+          "width": 3828874.0,
+          "height": 3493264.0,
+          "z_order": 5,
+          "text": "Why Nix  ? \nProvides hermetic build support\n\n \n\n\nAllows us to create distroless container images",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Why Nix  ? ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Provides hermetic build support",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": " ",
+              "runs": [
+                {
+                  "text": " ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Allows us to create distroless container images ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_6",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 3048000.0,
+          "top": 3246643.0,
+          "width": 6096000.0,
+          "height": 369332.0,
+          "z_order": 6,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7763257.0,
+          "top": 1032894.0,
+          "width": 3630168.0,
+          "height": 4343777.0,
+          "z_order": 7,
+          "image_id": "Promyse Ferguson Final.pptx_slide_10_shape_7_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4645152.0,
+          "top": 1445539.0,
+          "width": 2865105.0,
+          "height": 3306720.0,
+          "z_order": 8,
+          "image_id": "Promyse Ferguson Final.pptx_slide_10_shape_8_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_10_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 381003.0,
+          "top": 3848245.0,
+          "width": 3828874.0,
+          "height": 1150274.0,
+          "z_order": 9,
+          "text": "\u201cRegardless of when or where the build produces identical outputs\u201d",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u201c",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "Regardless of when or where the build produces identical outputs",
+                  "bold": null,
+                  "italic": true,
+                  "font_size": null
+                },
+                {
+                  "text": "\u201d",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_11",
+      "slide_index": 11,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_11_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Nix build chain",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Nix build chain",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_11_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 6588074.0,
+          "top": 842962.0,
+          "width": 4615732.0,
+          "height": 5172075.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_11_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_11_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_11_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "11",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_11_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 458093.0,
+          "top": 1302173.0,
+          "width": 5450300.0,
+          "height": 3566104.0,
+          "z_order": 5,
+          "text": "Layer 1 (mkGoldenImage)\n\nThe shared foundation a function that injects that hardening staples \nWraps whatever the app caller passes\n\nLayer  2\nA thin wrapper, run the language\u2019s build helper to produce the app \nLayer 3\nStarter code with a call to the runtime builder",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Layer 1 (",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "mkGoldenImage",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": ")",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "T",
+              "runs": [
+                {
+                  "text": "The shared foundation a function that injects that hardening staples ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "W",
+              "runs": [
+                {
+                  "text": "Wraps whatever the app caller passes",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Layer  2",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "A thin wrapper, run the language\u2019s build helper to produce the app ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Layer 3",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Starter code with a call to the runtime builder ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_11_shape_6",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 2824073.0,
+          "top": 2349077.0,
+          "width": 4531007.0,
+          "height": 991078.0,
+          "z_order": 6
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_12",
+      "slide_index": 12,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_12_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_12_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 0,
+          "top": 0,
+          "width": 12192000.0,
+          "height": 6269548.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_12_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_12_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_12_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "12",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_13",
+      "slide_index": 13,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_13_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Developer Interface",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Developer Interface",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_13_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_13_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_13_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "13",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_13_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 381003.0,
+          "top": 1015999.0,
+          "width": 5781964.0,
+          "height": 3586623.0,
+          "z_order": 4,
+          "text": "DevBox\nCreates isolated, reproducible development environments that run anywhere\nNo Docker containers or Nix lang required\n\n\nDeveloper POV\nA Go CLI tool updates the local Helm config file\nChanges are pushed to the main branch in ADO, either directly or after PR approval\nArgoCD continuously watches the ADO repo, syncing the cluster on changes",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "DevBox",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Creates isolated, reproducible development environments that run anywhere",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "No Docker containers or Nix lang required",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Developer POV",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "A Go CLI tool updates the local Helm config file",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Changes are pushed to the main branch in ADO, either directly or after PR approval",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "ArgoCD continuously watches the ADO repo, syncing the cluster on changes",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_13_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 6257541.0,
+          "top": 1222933.0,
+          "width": 5847214.0,
+          "height": 4853510.0,
+          "z_order": 5
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_13_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 238397.0,
+          "top": 4773168.0,
+          "width": 5144305.0,
+          "height": 1303275.0,
+          "z_order": 6,
+          "image_id": "Promyse Ferguson Final.pptx_slide_13_shape_6_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_14",
+      "slide_index": 14,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_14_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Cluster Networking",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Cluster Networking",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_14_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 6417734.0,
+          "top": 877824.0,
+          "width": 5283200.0,
+          "height": 5273033.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_14_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_14_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_14_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "14",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_14_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 381003.0,
+          "top": 877824.0,
+          "width": 5586984.0,
+          "height": 4407360.0,
+          "z_order": 5,
+          "text": "Problem \n\nBare-metal clusters have no cloud provider to fulfill LoadBalancer services\nNamespaces alone don't isolate network traffic \u2013 any pod can reach any pod by default\n\n\nSolution\nMetalLB fills the LoadBalancer gap, assigning \u201creal\u201d external IPs on bare metal\nEnvoy Proxy is the single ingress point, HTTPRoutes map traffic to the right service per namespace \nNetworkPolicies deny pod-to-pod traffic across namespaces by default",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Problem ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Bare-metal clusters have no cloud provider to fulfill LoadBalancer services",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "Namespaces alone don't isolate network traffic \u2013 any pod can reach any pod by default",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Solution",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MetalLB fills the LoadBalancer gap, assigning \u201creal\u201d external IPs on bare metal",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "E",
+              "runs": [
+                {
+                  "text": "Envoy Proxy is the single ingress point, HTTPRoutes map traffic to the right service per namespace ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "NetworkPolicies deny pod-to-pod traffic across namespaces by default",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_15",
+      "slide_index": 15,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_15_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459146.0,
+          "top": 1784150.0,
+          "width": 4613598.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "Closing",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Closing",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_15_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_15_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_15_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "15",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_16",
+      "slide_index": 16,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_16_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Future Implementation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Future Implementation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_16_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 311909.0,
+          "top": 984260.0,
+          "width": 4946550.0,
+          "height": 4889479.0,
+          "z_order": 1,
+          "text": "Cryptographic K8s Enforcements\nGuard the cluster footprint with layer signing and encrypted secrets\neBPF Toolset Extension\nLeverage kernel-level inspection \u201ccloud-native\u201d tooling",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Cryptographic K8s Enforcements",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "G",
+              "runs": [
+                {
+                  "text": "Guard the cluster footprint with layer signing and encrypted secrets",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "eBPF",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 18.0
+                },
+                {
+                  "text": " Toolset Extension",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Leverage kernel-level inspection \u201ccloud-native\u201d tooling",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_16_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_16_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_16_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "16",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_16_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4988262.0,
+          "top": 1234912.0,
+          "width": 7203738.0,
+          "height": 4008004.0,
+          "z_order": 5,
+          "image_id": "Promyse Ferguson Final.pptx_slide_16_shape_5_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_17",
+      "slide_index": 17,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_17_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Questions?",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions?",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_17_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 456723.0,
+          "top": 963599.0,
+          "width": 11278551.0,
+          "height": 5172789.0,
+          "z_order": 1,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_17_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_17_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_17_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "17",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Promyse Ferguson Final.pptx_slide_18",
+      "slide_index": 18,
+      "layout_name": "End Slide with Legal",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_18_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1571105.0,
+          "width": 4493750.0,
+          "height": 1795550.0,
+          "z_order": 0,
+          "text": "Thank You",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Thank You",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_18_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 3564366.0,
+          "top": -2.0,
+          "width": 8477739.0,
+          "height": 6858001.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_18_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8898665.0,
+          "top": 6407579.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_18_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "18",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Promyse Ferguson Final.pptx_slide_18_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "National Security Solutions Internship | 2025",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2025",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

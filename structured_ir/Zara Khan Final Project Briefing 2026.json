@@ -1,0 +1,2960 @@
+{
+  "schema_version": "ir.v2",
+  "metadata": {
+    "filename": "Zara Khan Final Project Briefing 2026.pptx",
+    "title": "KBR - 16x9 Presentation Template",
+    "author": "Zara Khan",
+    "author_source": "slide_presenter",
+    "created": "2025-01-06 22:25:21",
+    "modified": "2026-08-30 11:18:04",
+    "slide_count": 16
+  },
+  "slides": [
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_1",
+      "slide_index": 1,
+      "layout_name": "1_Title Slide - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_1_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "CENTER_TITLE (3)",
+          "left": 419075.0,
+          "top": 750197.0,
+          "width": 6619881.0,
+          "height": 1954090.0,
+          "z_order": 0,
+          "text": "AI SysMLv1 Integration",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "AI SysMLv1 Integration\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_1_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "SUBTITLE (4)",
+          "left": 419073.0,
+          "top": 2872059.0,
+          "width": 5045081.0,
+          "height": 953702.0,
+          "z_order": 1,
+          "text": "Presented by Zara Khan | August 06, 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Presented by Zara Khan | August 06, 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_1_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 4536178.0,
+          "top": -981.0,
+          "width": 7653017.0,
+          "height": 6862398.0,
+          "z_order": 2
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_1_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8915246.0,
+          "top": 6408461.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_1_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "1",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_1_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "National Security Solutions Internship | 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_2",
+      "slide_index": 2,
+      "layout_name": "Agenda - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_2_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1186961.0,
+          "width": 2425144.0,
+          "height": 483577.0,
+          "z_order": 0,
+          "text": "Agenda",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Agenda",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_2_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_2_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_2_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_2_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4347169.0,
+          "top": 733391.0,
+          "width": 7224820.0,
+          "height": 4929139.0,
+          "z_order": 4,
+          "text": "Introduction\nAbout Me\nPurpose\nProject Summary & Objectives\nProject Overview\u00a0\nProject Details\nGUI Demo\u00a0\nUse Cases\nArchitecture Features\nFramework Diagram\nInitial Challenges and Fixes\nRemaining Challenges\u00a0\nClosing\nNext Steps\nInternship Impact\nQuestions",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "About Me",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Purpose",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Summary & Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Project Overview\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Details",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "G",
+              "runs": [
+                {
+                  "text": "GUI Demo\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "U",
+              "runs": [
+                {
+                  "text": "Use Cases",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Architecture Features",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "F",
+              "runs": [
+                {
+                  "text": "Framework Diagram",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Initial Challenges and Fixes",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Remaining Challenges\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Closing",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "Next Steps",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Internship Impact",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_2_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 459146.0,
+          "top": 1754925.0,
+          "width": 2433524.0,
+          "height": 1115459.0,
+          "z_order": 5,
+          "text": "08/06/2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "08/06/2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3",
+      "slide_index": 3,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Introduction",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "3",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8172696.0,
+          "top": 1059543.0,
+          "width": 3134612.0,
+          "height": 3002024.0,
+          "z_order": 4,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8252505.0,
+          "top": 4378554.0,
+          "width": 2973159.0,
+          "height": 1613352.0,
+          "z_order": 5,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_3_shape_6",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 457200.0,
+          "top": 947057.0,
+          "width": 7206342.0,
+          "height": 5050970.0,
+          "z_order": 6
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4",
+      "slide_index": 4,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Purpose",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Purpose",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "4",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 356952.0,
+          "top": 922588.0,
+          "width": 8384661.0,
+          "height": 5230819.0,
+          "z_order": 4,
+          "text": "Engineers lose time manually navigating SysML models, finding artifacts, validating traceability\u00a0\nMore manual coordination\u00a0\nMBSE tools are difficult to use for non-experts\nAI-assisted MBSE tool makes KBR more competitive and allows for more efficient work with the customer\u00a0\nScale digital engineering performance across the organization",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "E",
+              "runs": [
+                {
+                  "text": "Engineers lose time manually navigating ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 25.0
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 25.0
+                },
+                {
+                  "text": " models, finding artifacts, validating traceability\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 25.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "More manual coordination\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 25.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MBSE tools are difficult to use for non-experts",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 25.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "AI-assisted MBSE tool makes KBR more competitive and allows for more efficient work with the customer\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 25.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Scale digital engineering performance across the organization\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 25.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8748420.0,
+          "top": 924257.0,
+          "width": 1882096.0,
+          "height": 1906475.0,
+          "z_order": 5,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9209313.0,
+          "top": 4773385.0,
+          "width": 1438731.0,
+          "height": 1475017.0,
+          "z_order": 6,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_6_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 10220376.0,
+          "top": 2698710.0,
+          "width": 1874159.0,
+          "height": 1964874.0,
+          "z_order": 7,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_4_shape_7_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5",
+      "slide_index": 5,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Project Overview",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Overview",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "5",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 402091.0,
+          "top": 922588.0,
+          "width": 7613699.0,
+          "height": 5079665.0,
+          "z_order": 4,
+          "text": "Enable natural language interaction with Cameo\u00a0SysML\u00a0models\u00a0\nDeliver a prototype AI integration layer across\u00a0Jython\u00a0plugin, MCP (Model Context Protocol) bridge, and LLM endpoints\u00a0\nAccelerate MBSE analysis, navigation, and workflows\u00a0\nBuild a scalable prototype for future AI-enabled engineering tools\u00a0\nOptimize long term digital engineering strategy",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "E",
+              "runs": [
+                {
+                  "text": "Enable natural language interaction with Cameo\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                },
+                {
+                  "text": "\u00a0models\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Deliver a prototype AI integration layer across\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                },
+                {
+                  "text": "Jython",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                },
+                {
+                  "text": "\u00a0plugin, MCP (Model Context Protocol) bridge, and LLM endpoints\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Accelerate MBSE analysis, navigation, and workflows\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Build a scalable prototype for future AI-enabled engineering tools\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "O",
+              "runs": [
+                {
+                  "text": "Optimize long term digital engineering strategy\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8341260.0,
+          "top": 3429574.0,
+          "width": 3429661.0,
+          "height": 818706.0,
+          "z_order": 5,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9301220.0,
+          "top": 1883196.0,
+          "width": 1504950.0,
+          "height": 1542762.0,
+          "z_order": 6,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_6_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8021082.0,
+          "top": 759064.0,
+          "width": 4065645.0,
+          "height": 906197.0,
+          "z_order": 7,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_7_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9303872.0,
+          "top": 4243404.0,
+          "width": 1590735.0,
+          "height": 1911453.0,
+          "z_order": 8,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_5_shape_8_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_6",
+      "slide_index": 6,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_6_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 0,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_6_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_6_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "6",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_6_shape_3",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 356906.0,
+          "top": -2754.0,
+          "width": 11494743.0,
+          "height": 6863508.0,
+          "z_order": 3
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_7",
+      "slide_index": 7,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_7_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Use Cases",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Use Cases",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_7_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_7_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_7_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "7",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_7_shape_4",
+          "shape_type": "table",
+          "placeholder_type": null,
+          "left": 417285.0,
+          "top": 925285.0,
+          "width": 11363313.0,
+          "height": 5315530.0,
+          "z_order": 4,
+          "table": {
+            "has_header": true,
+            "rows": [
+              [
+                "Ideal Use Case",
+                "Sample Query",
+                "Value"
+              ],
+              [
+                "Requirements allocation and traceability",
+                "\"What requirements are allocated to this subsystem?\"",
+                "Validates scope ownership and catches missing allocations"
+              ],
+              [
+                "Interface visibility",
+                "\"What interfaces connect to this component?\"",
+                "Understand integration points and reduce interface mismatching"
+              ],
+              [
+                "Dependency impact analysis",
+                "\"Show me upstream dependencies for this element.\"",
+                "Safer change planning by revealing what breaks if the element changes"
+              ],
+              [
+                "Verification gap detection",
+                "\"What requirements are not yet satisfied?\"",
+                "Surface compliance and test gaps early"
+              ],
+              [
+                "Guided structure authoring",
+                "\"Create a block named FlightController under Logical Architecture Package.\"",
+                "Model authoring from natural language request"
+              ],
+              [
+                "Behavior modeling",
+                "\"Create an activity diagram for a stopwatch with Start, Tick, Stop, and Reset.\"",
+                "Draft generation for behavior models"
+              ]
+            ],
+            "merged_cells": []
+          }
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8",
+      "slide_index": 8,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Architecture Features",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Architecture Features\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "8",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 361555.0,
+          "top": 1059729.0,
+          "width": 10362881.0,
+          "height": 4937095.0,
+          "z_order": 4,
+          "text": "Intent Routing\u00a0\nInterprets user request, classifies it, and sends to safest execution path\n\nGrounding Service\nAnchors responses and plans to real model data from Cameo so outputs are relevant and traceable\u00a0\n\nValidation\u00a0\nApplies guardrails before execution including capability and policy checks",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Intent Routing\u00a0",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Interprets user request, classifies it, and sends to safest execution path",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "G",
+              "runs": [
+                {
+                  "text": "Grounding Service",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Anchors responses and plans to real model data from Cameo so outputs are relevant and traceable\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "V",
+              "runs": [
+                {
+                  "text": "Validation\u00a0",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Applies guardrails before execution including capability and policy checks\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 11009428.0,
+          "top": 1718016.0,
+          "width": 822438.0,
+          "height": 743632.0,
+          "z_order": 5,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 10932886.0,
+          "top": 3058885.0,
+          "width": 967016.0,
+          "height": 939801.0,
+          "z_order": 6,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_6_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 11014529.0,
+          "top": 4728029.0,
+          "width": 803730.0,
+          "height": 830944.0,
+          "z_order": 7,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_8_shape_7_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_9",
+      "slide_index": 9,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_9_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 0,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_9_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_9_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "9",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_9_shape_3",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 137048.0,
+          "top": 132269.0,
+          "width": 11927699.0,
+          "height": 6591111.0,
+          "z_order": 3,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_9_shape_3_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_9_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 924941.0,
+          "top": -198887.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 4,
+          "text": "Architecture Framework Diagram",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Architecture Framework Diagram\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10",
+      "slide_index": 10,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Initial Challenges and Fixes",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Initial Challenges and Fixes\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "10",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 653409.0,
+          "top": 1592211.0,
+          "width": 4973929.0,
+          "height": 4503673.0,
+          "z_order": 4,
+          "text": "No external API access for approved LLMs\nInconsistent environment setup\nPlugin and backend were disconnected for write capabilities\u00a0\nModel queries returned noisy responses",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "No external API access for approved LLMs",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Inconsistent environment setup",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Plugin and backend were disconnected for write capabilities\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "Model queries returned noisy responses\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6492348.0,
+          "top": 1592209.0,
+          "width": 4983109.0,
+          "height": 4503675.0,
+          "z_order": 5,
+          "text": "Local LLM hosting\u00a0\nEnvironment variables and dependency installation\u00a0\nMCP bridge and orchestration layer\u00a0\nFiltering improvements",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Local LLM hosting\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "E",
+              "runs": [
+                {
+                  "text": "Environment variables and dependency installation\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MCP bridge and orchestration layer\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "F",
+              "runs": [
+                {
+                  "text": "Filtering improvements\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 28.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1042507.0,
+          "top": 969851.0,
+          "width": 4202418.0,
+          "height": 498696.0,
+          "z_order": 6,
+          "text": "Initial Challenges",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Initial Challenges",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 26.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_10_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6890627.0,
+          "top": 969850.0,
+          "width": 4202418.0,
+          "height": 498696.0,
+          "z_order": 7,
+          "text": "Fixes",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Fixes",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 26.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11",
+      "slide_index": 11,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Remaining Challenges",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Remaining Challenges\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "11",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 553624.0,
+          "top": 1088364.0,
+          "width": 9122740.0,
+          "height": 4902815.0,
+          "z_order": 4,
+          "text": "LLM host is down\u00a0\nMCP, plugin, bridge startup dependent on correct environment setup\u00a0\nRetrieval quality \nDegrade/incomplete exports\nResponse quality",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "LLM host is down\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MCP, plugin, bridge startup dependent on correct environment setup\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Retrieval quality ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Degrade/incomplete exports",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Response quality",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9974921.0,
+          "top": 4111848.0,
+          "width": 2021570.0,
+          "height": 2018735.0,
+          "z_order": 5,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_11_shape_5_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12",
+      "slide_index": 12,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Next Steps",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Next Steps\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "12",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 462910.0,
+          "top": 1351435.0,
+          "width": 8197453.0,
+          "height": 4476459.0,
+          "z_order": 4,
+          "text": "Handoff documentation\nBroader use testing\u00a0\nLLM access/stronger model\u00a0\nModel quality\u00a0\nRetrieval quality\nResponse quality",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "H",
+              "runs": [
+                {
+                  "text": "Handoff documentation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Broader use testing\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "LLM access/stronger model\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "Model quality\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Retrieval quality",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Response quality\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8915400.0,
+          "top": 1358901.0,
+          "width": 2108201.0,
+          "height": 2071915.0,
+          "z_order": 5,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9762671.0,
+          "top": 3947885.0,
+          "width": 2091874.0,
+          "height": 2073732.0,
+          "z_order": 6,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_12_shape_6_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13",
+      "slide_index": 13,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Internship Impact",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Internship Impact\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "13",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 462910.0,
+          "top": 1324221.0,
+          "width": 9195311.0,
+          "height": 4666958.0,
+          "z_order": 4,
+          "text": "Learning SysML/Cameo/Jython\nInvestigating environment challenges\nTroubleshooting infrastructure and setup issues\u00a0\nDeveloping documentation\u00a0\nIdentifying limitations and future improvements",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Learning SysML/Cameo/",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                },
+                {
+                  "text": "Jython",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Investigating environment challenges",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "T",
+              "runs": [
+                {
+                  "text": "Troubleshooting infrastructure and setup issues\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Developing documentation\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Identifying limitations and future improvements\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 36.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9929455.0,
+          "top": 3915533.0,
+          "width": 2128160.0,
+          "height": 2073731.0,
+          "z_order": 5,
+          "image_id": "Zara Khan Final Project Briefing 2026.pptx_slide_13_shape_5_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_14",
+      "slide_index": 14,
+      "layout_name": "End Slide with Legal",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_14_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1571105.0,
+          "width": 4493750.0,
+          "height": 1795550.0,
+          "z_order": 0,
+          "text": "Questions?",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions?\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_14_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 3564366.0,
+          "top": -2.0,
+          "width": 8477739.0,
+          "height": 6858001.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_14_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8898665.0,
+          "top": 6407579.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_14_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "14",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_14_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "National Security Solutions Internship | 2025",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2025",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_15",
+      "slide_index": 15,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_15_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "MCP + RAG",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "MCP + RAG\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_15_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_15_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_15_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "15",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_15_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 413657.0,
+          "top": 817127.0,
+          "width": 11357813.0,
+          "height": 5211378.0,
+          "z_order": 4,
+          "text": "Definition:\nRAG \u2013 AI first retrieves relevant data from knowledge source, grounded responses\u00a0\nMCP \u2013 open standard for AI assistant to discover and call external tools, data, and services\nModels and clients have shared capabilities\n\u00a0Relevance:\nCameo plugin routes prompts by mode \u2013 orchestrator endpoint for grounded responses\nMCP services read JSON model context\nRetrieval path uses the exported model data with RAG search and evidence gating",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a0Definition:",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "RAG \u2013 AI first retrieves relevant data from knowledge source, grounded responses\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MCP \u2013 open standard for AI assistant to discover and call external tools, data, and services",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "Models and clients have shared capabilities",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a0Relevance:",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Cameo plugin routes prompts by mode \u2013 orchestrator endpoint for grounded responses",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MCP services read JSON model context",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Retrieval path uses the exported model data with RAG search and evidence gating\u00a0",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 2,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Zara Khan Final Project Briefing 2026.pptx_slide_16",
+      "slide_index": 16,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_16_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 0,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_16_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_16_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "16",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Zara Khan Final Project Briefing 2026.pptx_slide_16_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 3898.0,
+          "top": -8858.0,
+          "width": 12187924.0,
+          "height": 6875194.0,
+          "z_order": 3
+        }
+      ]
+    }
+  ]
+}

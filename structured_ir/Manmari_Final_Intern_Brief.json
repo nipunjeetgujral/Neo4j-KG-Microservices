@@ -1,0 +1,6143 @@
+{
+  "schema_version": "ir.v2",
+  "metadata": {
+    "filename": "Manmari_Final_Intern_Brief.pptx",
+    "title": "KBR - 16x9 Presentation Template",
+    "author": "Lalit Manmari",
+    "author_source": "slide_presenter",
+    "created": "2025-01-06 22:25:21",
+    "modified": "2026-08-06 17:39:58",
+    "slide_count": 23
+  },
+  "slides": [
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_1",
+      "slide_index": 1,
+      "layout_name": "1_Title Slide - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_1_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "CENTER_TITLE (3)",
+          "left": 419076.0,
+          "top": 750197.0,
+          "width": 5676924.0,
+          "height": 1954090.0,
+          "z_order": 0,
+          "text": "TIMBER and RCS Prediction Model",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "TIMBER and RCS Prediction Model",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_1_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "SUBTITLE (4)",
+          "left": 419073.0,
+          "top": 2872059.0,
+          "width": 5045081.0,
+          "height": 953702.0,
+          "z_order": 1,
+          "text": "Presented by Lalit Manmari | August 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Presented by Lalit Manmari | August 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_1_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 4536178.0,
+          "top": -981.0,
+          "width": 7653017.0,
+          "height": 6862398.0,
+          "z_order": 2
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_1_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8915246.0,
+          "top": 6408461.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_1_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "1",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_1_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "National Security Solutions Internship | 2025",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2025",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_2",
+      "slide_index": 2,
+      "layout_name": "Agenda - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_2_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1186961.0,
+          "width": 2425144.0,
+          "height": 483577.0,
+          "z_order": 0,
+          "text": "Agenda",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Agenda",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_2_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_2_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_2_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_2_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4510454.0,
+          "top": 1186962.0,
+          "width": 7224820.0,
+          "height": 4929139.0,
+          "z_order": 4,
+          "text": "Introduction\nAbout Me\nPurpose\nSynthetic Aperture Radar (SAR) Overview\nProject 1: TIMBER\nProject Summary and Objectives\nProject Details (Data Production and Testing)\nProject 2: RCS Prediction Model\nProject Summary and Objectives\nProject Details (Dataset and Model)\nQuestions",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "About Me",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Purpose",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Synthetic Aperture Radar (SAR) Overview",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project 1: TIMBER",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Project Summary and Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Project Details (Data Production and Testing)",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project 2: RCS Prediction Model",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Project Summary and Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Project Details (Dataset and Model)",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_2_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 459146.0,
+          "top": 1754925.0,
+          "width": 2433524.0,
+          "height": 1115459.0,
+          "z_order": 5,
+          "text": "August 6th, 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "August 6th, 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_3",
+      "slide_index": 3,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Introduction",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "3",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 452019.0,
+          "top": 1119635.0,
+          "width": 3892845.0,
+          "height": 4638908.0,
+          "z_order": 4,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 673487.0,
+          "top": 1343025.0,
+          "width": 3448050.0,
+          "height": 4171950.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_6",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 4761889.0,
+          "top": 1270857.0,
+          "width": 6170498.0,
+          "height": 4865531.0,
+          "z_order": 6
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_7",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 5076280.0,
+          "top": 1256031.0,
+          "width": 4413215.0,
+          "height": 664789.0,
+          "z_order": 7
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_3_shape_8",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 5076280.0,
+          "top": 3564819.0,
+          "width": 4413215.0,
+          "height": 664789.0,
+          "z_order": 8
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_4",
+      "slide_index": 4,
+      "layout_name": "1_Title Slide - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_4_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "SUBTITLE (4)",
+          "left": 352537.0,
+          "top": 1060110.0,
+          "width": 5403903.0,
+          "height": 953702.0,
+          "z_order": 0,
+          "text": "Synthetic Aperture Radar (SAR)\nA remote sensing technology that enables high resolution imagery regardless of time of day or weather conditions.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Synthetic Aperture Radar (SAR)",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "A remote sensing technology that enables high resolution imagery regardless of time of day or weather conditions. ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_4_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 4412807.0,
+          "top": -8238.0,
+          "width": 7653017.0,
+          "height": 6862398.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_4_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_4_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_4_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "4",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_4_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 352536.0,
+          "top": 3264985.0,
+          "width": 3973939.0,
+          "height": 953702.0,
+          "z_order": 5,
+          "text": "Sensor Independent Complex Data (SICD) is a SAR product that preserves complex data and includes all relevant metadata.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Sensor Independent Complex Data (SICD) is a SAR product that preserves complex data and includes all relevant metadata.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_5",
+      "slide_index": 5,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_5_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 421975.0,
+          "top": 3057247.0,
+          "width": 4799452.0,
+          "height": 756773.0,
+          "z_order": 0,
+          "text": "TIMBER",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "TIMBER",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 40.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_5_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_5_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_5_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "5",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_6",
+      "slide_index": 6,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "TIMBER Project Overview",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "TIMBER Project Overview",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 584045.0,
+          "top": 1096826.0,
+          "width": 4521677.0,
+          "height": 5172789.0,
+          "z_order": 1,
+          "text": "TIMBER: Complex-valued extension of CROMA for land segmentation and classification\nGoal: Determine whether preserving full SAR information improves accuracy\nChallenge: Most SAR datasets preserve only real values, removing the imaginary component\nCompleted:\nPipeline validation and execution\nDataset pair verification\nInitial complex vs. real-valued architecture comparison",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "TIMBER: ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": "Complex-valued extension of ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": "CROMA",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": " for land segmentation and classification",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Goal:",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": " Determine whether preserving full SAR information improves accuracy",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Challenge:",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": " Most SAR datasets preserve only real values, removing the imaginary component",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Completed:",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Pipeline validation and execution",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Dataset pair verification",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Initial complex vs. real-valued architecture comparison",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "6",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 5751908.0,
+          "top": 829101.0,
+          "width": 5466902.0,
+          "height": 3221353.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6677296.0,
+          "top": 954281.0,
+          "width": 980495.0,
+          "height": 978413.0,
+          "z_order": 6,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_6_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9323493.0,
+          "top": 954281.0,
+          "width": 981026.0,
+          "height": 978412.0,
+          "z_order": 7,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_7_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 5751908.0,
+          "top": 4050454.0,
+          "width": 5466902.0,
+          "height": 2219161.0,
+          "z_order": 8,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_6_shape_8_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_7",
+      "slide_index": 7,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Building the Training Dataset for Pretraining",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Building the Training Dataset for Pretraining",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "7",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 456724.0,
+          "top": 1873179.0,
+          "width": 2697480.0,
+          "height": 3383280.0,
+          "z_order": 4,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 685324.0,
+          "top": 2056059.0,
+          "width": 548640.0,
+          "height": 457200.0,
+          "z_order": 5,
+          "text": "1",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "1",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1393984.0,
+          "top": 2513259.0,
+          "width": 822960.0,
+          "height": 822960.0,
+          "z_order": 6,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 639604.0,
+          "top": 3519099.0,
+          "width": 2331720.0,
+          "height": 457200.0,
+          "z_order": 7,
+          "text": "Download",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Download",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 685324.0,
+          "top": 4022019.0,
+          "width": 2240280.0,
+          "height": 1097280.0,
+          "z_order": 8,
+          "text": "Pull matching SAR + EO chips of the same geolocation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Pull matching SAR + EO chips of the same geolocation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 3081052.0,
+          "top": 3171627.0,
+          "width": 320040.0,
+          "height": 822960.0,
+          "z_order": 9,
+          "text": "\u203a",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u203a",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 30.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6180868.0,
+          "top": 1873179.0,
+          "width": 2697480.0,
+          "height": 3383280.0,
+          "z_order": 10,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6409468.0,
+          "top": 2056059.0,
+          "width": 548640.0,
+          "height": 457200.0,
+          "z_order": 11,
+          "text": "3",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "3",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7118128.0,
+          "top": 2513259.0,
+          "width": 822960.0,
+          "height": 822960.0,
+          "z_order": 12,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_13",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6363748.0,
+          "top": 3519099.0,
+          "width": 2331720.0,
+          "height": 457200.0,
+          "z_order": 13,
+          "text": "Pair up",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Pair up",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_14",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6409468.0,
+          "top": 4022019.0,
+          "width": 2240280.0,
+          "height": 1097280.0,
+          "z_order": 14,
+          "text": "Warp them up so they cover the exact same ground",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Warp them up so they cover the exact same ground",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_15",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 5943124.0,
+          "top": 3171627.0,
+          "width": 320040.0,
+          "height": 822960.0,
+          "z_order": 15,
+          "text": "\u203a",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u203a",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 30.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_16",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 3314224.0,
+          "top": 1873179.0,
+          "width": 2697480.0,
+          "height": 3383280.0,
+          "z_order": 16,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_17",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 3542824.0,
+          "top": 2056059.0,
+          "width": 548640.0,
+          "height": 457200.0,
+          "z_order": 17,
+          "text": "2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "2",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_18",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4251484.0,
+          "top": 2513259.0,
+          "width": 822960.0,
+          "height": 822960.0,
+          "z_order": 18,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_19",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 3497104.0,
+          "top": 3519099.0,
+          "width": 2331720.0,
+          "height": 457200.0,
+          "z_order": 19,
+          "text": "Clean",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Clean",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_20",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 3542824.0,
+          "top": 4022019.0,
+          "width": 2240280.0,
+          "height": 1097280.0,
+          "z_order": 20,
+          "text": "Filter out bad SAR + EO pairs",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Filter out bad SAR + EO pairs",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_21",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8805196.0,
+          "top": 3171627.0,
+          "width": 320040.0,
+          "height": 822960.0,
+          "z_order": 21,
+          "text": "\u203a",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u203a",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 30.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_22",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9042940.0,
+          "top": 1873179.0,
+          "width": 2697480.0,
+          "height": 3383280.0,
+          "z_order": 22,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_23",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9271540.0,
+          "top": 2056059.0,
+          "width": 548640.0,
+          "height": 457200.0,
+          "z_order": 23,
+          "text": "4",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "4",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_24",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9980200.0,
+          "top": 2513259.0,
+          "width": 822960.0,
+          "height": 822960.0,
+          "z_order": 24,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_25",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9225820.0,
+          "top": 3519099.0,
+          "width": 2331720.0,
+          "height": 457200.0,
+          "z_order": 25,
+          "text": "Package",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Package",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_26",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9271540.0,
+          "top": 4022019.0,
+          "width": 2240280.0,
+          "height": 1097280.0,
+          "z_order": 26,
+          "text": "Save matched pairs the model can train on",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Save matched pairs the model can train on",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_27",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1614120.0,
+          "top": 2730886.0,
+          "width": 395021.0,
+          "height": 395021.0,
+          "z_order": 27,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_27_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_28",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4476192.0,
+          "top": 2730886.0,
+          "width": 395021.0,
+          "height": 395021.0,
+          "z_order": 28,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_28_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_29",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7338264.0,
+          "top": 2730886.0,
+          "width": 395021.0,
+          "height": 395021.0,
+          "z_order": 29,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_29_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_30",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 10200336.0,
+          "top": 2730886.0,
+          "width": 395021.0,
+          "height": 395021.0,
+          "z_order": 30,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_7_shape_30_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_8",
+      "slide_index": 8,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Cleaning Challenges",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Cleaning Challenges",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "8",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6113157.0,
+          "top": 1349180.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 4,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6341757.0,
+          "top": 1468052.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 5,
+          "text": "Dark borders",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Dark borders",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6341757.0,
+          "top": 1700734.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 6,
+          "text": "sensor shadow at the edges",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "sensor shadow at the edges",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6113157.0,
+          "top": 3134822.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 7,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6341757.0,
+          "top": 3253694.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 8,
+          "text": "Empty corners",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Empty corners",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6341757.0,
+          "top": 3482471.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 9,
+          "text": "fill where there is no data",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "fill where there is no data",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6113157.0,
+          "top": 4920464.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 10,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6341757.0,
+          "top": 5039336.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 11,
+          "text": "Pure noise",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Pure noise",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6341757.0,
+          "top": 5254220.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 12,
+          "text": "no real image at all",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "no real image at all",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_13",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 2896464.0,
+          "top": 1078957.0,
+          "width": 1432274.0,
+          "height": 1432274.0,
+          "z_order": 13,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_13_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_14",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4323659.0,
+          "top": 1084311.0,
+          "width": 1523197.0,
+          "height": 1428382.0,
+          "z_order": 14,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_14_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_15",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 2896464.0,
+          "top": 2842115.0,
+          "width": 1432274.0,
+          "height": 1451221.0,
+          "z_order": 15,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_15_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_16",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4314485.0,
+          "top": 2842115.0,
+          "width": 1527512.0,
+          "height": 1451221.0,
+          "z_order": 16,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_16_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_17",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 2878191.0,
+          "top": 4612069.0,
+          "width": 1432274.0,
+          "height": 1438612.0,
+          "z_order": 17,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_17_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_18",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4310464.0,
+          "top": 4612069.0,
+          "width": 1537378.0,
+          "height": 1435004.0,
+          "z_order": 18,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_8_shape_18_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_9",
+      "slide_index": 9,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Solution and Data Production Results",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Solution and Data Production Results",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "9",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 891404.0,
+          "top": 1534812.0,
+          "width": 5955652.0,
+          "height": 4187793.0,
+          "z_order": 4,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7730289.0,
+          "top": 1271903.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 5,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8241785.0,
+          "top": 1534812.0,
+          "width": 2268843.0,
+          "height": 365760.0,
+          "z_order": 6,
+          "text": "400,000 SAR + EO pairs verified and ready to train",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "400,000 SAR + EO pairs verified and ready to train",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7730288.0,
+          "top": 2514600.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 7,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8060362.0,
+          "top": 2788920.0,
+          "width": 2631691.0,
+          "height": 365760.0,
+          "z_order": 8,
+          "text": "Data cleaning added an extra 20 minutes",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Data cleaning added an extra 20 minutes ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7730288.0,
+          "top": 3757297.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 9,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7958886.0,
+          "top": 4031617.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 10,
+          "text": "SICD cleaning removed noise, shadows, and fill",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "SICD cleaning removed noise, shadows, and fill",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7730288.0,
+          "top": 4999994.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 11,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_9_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7971106.0,
+          "top": 5274314.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 12,
+          "text": "Pipeline still reliable and efficient",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Pipeline still reliable and efficient ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_10",
+      "slide_index": 10,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "TIMBER: Paired EO + SAR Chips Dataset\u200b",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "TIMBER: Paired EO + SAR Chips Dataset",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "\u200b",
+                  "bold": false,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "10",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 916808.0,
+          "top": 916677.0,
+          "width": 5020235.0,
+          "height": 2599994.0,
+          "z_order": 4,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 916813.0,
+          "top": 1940426.0,
+          "width": 5020235.0,
+          "height": 2599994.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6288020.0,
+          "top": 904233.0,
+          "width": 5020236.0,
+          "height": 2599994.0,
+          "z_order": 6,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_6_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6288020.0,
+          "top": 1931743.0,
+          "width": 5020236.0,
+          "height": 2599995.0,
+          "z_order": 7,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_7_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6288020.0,
+          "top": 3612965.0,
+          "width": 5020236.0,
+          "height": 2599995.0,
+          "z_order": 8,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_8_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_9",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 916813.0,
+          "top": 3612965.0,
+          "width": 5020240.0,
+          "height": 2599996.0,
+          "z_order": 9,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_9_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 916808.0,
+          "top": 916677.0,
+          "width": 10391448.0,
+          "height": 145043.0,
+          "z_order": 10,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 883920.0,
+          "top": 1952868.0,
+          "width": 10401247.0,
+          "height": 119643.0,
+          "z_order": 11,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_10_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 916808.0,
+          "top": 3625409.0,
+          "width": 10401247.0,
+          "height": 128711.0,
+          "z_order": 12,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_11",
+      "slide_index": 11,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Downstream Training Results and Next Steps",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Downstream Training Results and Next Steps",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 264099.0,
+          "top": 978425.0,
+          "width": 6325668.0,
+          "height": 2585053.0,
+          "z_order": 1,
+          "text": "Downstream Training\nVerified downstream training is successful\nComplex-valued architecture can be trained successfully\nInitial performance was lower than expected\u000b\n\n\n\n\n\nKey Insight\nResults suggest that pretraining may be critical for TIMBER",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Downstream Training",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "V",
+              "runs": [
+                {
+                  "text": "Verified downstream training is successful",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Complex-valued architecture can be trained successfully",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Initial performance was lower than expected",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 2,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 2,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 2,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Key Insight",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Results suggest that pretraining may be critical for TIMBER",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "11",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7944661.0,
+          "top": 1186158.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 5,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8173261.0,
+          "top": 1436937.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 6,
+          "text": "Generate over 1 Million data pairs",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Generate over 1 Million data pairs",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7944661.0,
+          "top": 2944368.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 7,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8173261.0,
+          "top": 3197718.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 8,
+          "text": "Complete Pretraining \n(Trains Successfully)",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Complete Pretraining ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "(Trains Successfully)",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7944661.0,
+          "top": 4730010.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 9,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8173261.0,
+          "top": 5004330.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 10,
+          "text": "Train downstream using pretrained weights",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Train downstream using pretrained weights",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9461041.0,
+          "top": 2167792.0,
+          "width": 320040.0,
+          "height": 822960.0,
+          "z_order": 11,
+          "text": "\u203a",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u203a",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 30.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9471201.0,
+          "top": 3922798.0,
+          "width": 320040.0,
+          "height": 822960.0,
+          "z_order": 12,
+          "text": "\u203a",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u203a",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 30.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_13",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 264099.0,
+          "top": 3205189.0,
+          "width": 7096812.0,
+          "height": 1176278.0,
+          "z_order": 13,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_13_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_14",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 264099.0,
+          "top": 2842316.0,
+          "width": 7096812.0,
+          "height": 355402.0,
+          "z_order": 14,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_11_shape_14_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_12",
+      "slide_index": 12,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_12_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 421975.0,
+          "top": 3057247.0,
+          "width": 4799452.0,
+          "height": 756773.0,
+          "z_order": 0,
+          "text": "Radar Cross Section (RCS) Prediction Model",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Radar Cross Section (RCS) Prediction Model",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 40.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_12_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_12_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_12_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "12",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_13",
+      "slide_index": 13,
+      "layout_name": "Blank",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 0,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "13",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_3",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 0,
+          "top": 5865443.0,
+          "width": 12192000.0,
+          "height": 992558.0,
+          "z_order": 3,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_3_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 10800752.0,
+          "top": 53259.0,
+          "width": 983256.0,
+          "height": 970486.0,
+          "z_order": 4,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9791848.0,
+          "top": 64158.0,
+          "width": 1020479.0,
+          "height": 955063.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8820167.0,
+          "top": 64158.0,
+          "width": 1072810.0,
+          "height": 955063.0,
+          "z_order": 6,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_6_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7900817.0,
+          "top": 43805.0,
+          "width": 919350.0,
+          "height": 973430.0,
+          "z_order": 7,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_7_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6470246.0,
+          "top": 359022.0,
+          "width": 1253517.0,
+          "height": 368094.0,
+          "z_order": 8,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_13_shape_8_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_14",
+      "slide_index": 14,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Project Summary and Objectives",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Summary and Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 456723.0,
+          "top": 963599.0,
+          "width": 5639277.0,
+          "height": 5172789.0,
+          "z_order": 1,
+          "text": "Radar Cross Section: Measures how strongly an object reflects radar energy back to the sensor.\nAn experiment: Can RCS SAR imagery directly without using metadata?\nPurpose:\nComputing RCS requires working with SICD files, which are large and slow to work with.\n\nIf RCS can be estimated directly from SAR imagery:\nSmaller file formats can be used\nData loading and processing become significantly faster\nLarge-scale analysis becomes more practical",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Radar Cross Section: ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": "Measures how strongly an object reflects radar energy back to the sensor.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "An experiment: ",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": "Can RCS SAR imagery directly without using metadata?",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Purpose:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Computing RCS requires working with ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": "SICD files",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                },
+                {
+                  "text": ", which are large and slow to work with.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "If RCS can be estimated directly from SAR imagery:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Smaller file formats can be used",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Data loading and processing become significantly faster",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Large-scale analysis becomes more practical",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "14",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7210572.0,
+          "top": 1126425.0,
+          "width": 1275080.0,
+          "height": 914400.0,
+          "z_order": 5,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7385318.0,
+          "top": 1420043.0,
+          "width": 1491600.0,
+          "height": 322415.0,
+          "z_order": 6,
+          "text": "Capella",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Capella",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7377502.0,
+          "top": 2921219.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 7,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7606102.0,
+          "top": 3174569.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 8,
+          "text": "Dataset of 500,000 SAR chips (PNG) and calculating RCS labels",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Dataset of 500,000 SAR chips (PNG) and calculating RCS labels",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7377502.0,
+          "top": 4706861.0,
+          "width": 3291840.0,
+          "height": 914400.0,
+          "z_order": 9,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7606102.0,
+          "top": 4981181.0,
+          "width": 2834640.0,
+          "height": 365760.0,
+          "z_order": 10,
+          "text": "Train a Convolutional Neural Network (CNN) to predict RCS",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Train a Convolutional Neural Network (CNN) to predict RCS",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9491507.0,
+          "top": 1139468.0,
+          "width": 1275080.0,
+          "height": 914400.0,
+          "z_order": 11,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9753929.0,
+          "top": 1435461.0,
+          "width": 1491600.0,
+          "height": 322415.0,
+          "z_order": 12,
+          "text": "Umbra",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Umbra",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_13",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 7848112.0,
+          "top": 2040825.0,
+          "width": 820238.0,
+          "height": 838454.0,
+          "z_order": 13
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_14",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 9308809.0,
+          "top": 2053868.0,
+          "width": 820238.0,
+          "height": 846381.0,
+          "z_order": 14
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_14_shape_15",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 9023422.0,
+          "top": 3835619.0,
+          "width": 0,
+          "height": 713232.0,
+          "z_order": 15
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_15",
+      "slide_index": 15,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "RCS Prediction: Chipped SAR Dataset",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "RCS Prediction: Chipped SAR Dataset",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "15",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 593660.0,
+          "top": 1845392.0,
+          "width": 3233797.0,
+          "height": 3233797.0,
+          "z_order": 4,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4413453.0,
+          "top": 1812100.0,
+          "width": 3233798.0,
+          "height": 3233798.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_6",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 4118612.0,
+          "top": 5155297.0,
+          "width": 3823480.0,
+          "height": 369332.0,
+          "z_order": 6,
+          "text": "Medium: 25.08",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Medium: 25.08",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_7",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 381003.0,
+          "top": 5155297.0,
+          "width": 3823480.0,
+          "height": 369332.0,
+          "z_order": 7,
+          "text": "High: 34.78",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "High: 34.78",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8233247.0,
+          "top": 1845391.0,
+          "width": 3233798.0,
+          "height": 3233798.0,
+          "z_order": 8,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_8_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_15_shape_9",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 7856221.0,
+          "top": 5155297.0,
+          "width": 3823480.0,
+          "height": 369332.0,
+          "z_order": 9,
+          "text": "Low: 13.61",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Low: 13.61",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_16",
+      "slide_index": 16,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "RCS Prediction: However\u2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "RCS Prediction: However\u2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "16",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 593660.0,
+          "top": 1845392.0,
+          "width": 3233797.0,
+          "height": 3233797.0,
+          "z_order": 4,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4413453.0,
+          "top": 1812100.0,
+          "width": 3233798.0,
+          "height": 3233798.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_6",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 4118612.0,
+          "top": 5155297.0,
+          "width": 3823480.0,
+          "height": 369332.0,
+          "z_order": 6,
+          "text": "Medium: 24.87",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Medium: 24.87",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_7",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 381003.0,
+          "top": 5155297.0,
+          "width": 3823480.0,
+          "height": 369332.0,
+          "z_order": 7,
+          "text": "High: 30.32",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "High: 30.32",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8233247.0,
+          "top": 1845391.0,
+          "width": 3233798.0,
+          "height": 3233798.0,
+          "z_order": 8,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_8_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_9",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 7856221.0,
+          "top": 5155297.0,
+          "width": 3823480.0,
+          "height": 369332.0,
+          "z_order": 9,
+          "text": "Low: 13.61",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Low: 13.61",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_10",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 593660.0,
+          "top": 1812100.0,
+          "width": 3267180.0,
+          "height": 3267180.0,
+          "z_order": 10,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_10_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_11",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4413453.0,
+          "top": 1812100.0,
+          "width": 3233798.0,
+          "height": 3233798.0,
+          "z_order": 11,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_16_shape_11_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_17",
+      "slide_index": 17,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 0,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "17",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_3",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 456724.0,
+          "top": 2092635.0,
+          "width": 7695056.0,
+          "height": 896112.0,
+          "z_order": 3,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_4",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 731044.0,
+          "top": 2266371.0,
+          "width": 548640.0,
+          "height": 548640.0,
+          "z_order": 4,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 851745.0,
+          "top": 2387072.0,
+          "width": 307238.0,
+          "height": 307238.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1508284.0,
+          "top": 2184075.0,
+          "width": 5120640.0,
+          "height": 731520.0,
+          "z_order": 6,
+          "text": "First regression model",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "First regression model",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4644198.0,
+          "top": 2184075.0,
+          "width": 3244935.0,
+          "height": 731520.0,
+          "z_order": 7,
+          "text": "Created a simple CNN architecture, but accuracy was poor",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Created a simple CNN architecture, but accuracy was poor",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 13.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 456723.0,
+          "top": 3116763.0,
+          "width": 7695055.0,
+          "height": 896112.0,
+          "z_order": 8,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 731044.0,
+          "top": 3290499.0,
+          "width": 548640.0,
+          "height": 548640.0,
+          "z_order": 9,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_10",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 851745.0,
+          "top": 3411200.0,
+          "width": 307238.0,
+          "height": 307238.0,
+          "z_order": 10,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_10_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1508284.0,
+          "top": 3208203.0,
+          "width": 5120640.0,
+          "height": 731520.0,
+          "z_order": 11,
+          "text": "Bigger, fancier model",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Bigger, fancier model",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4652865.0,
+          "top": 3208203.0,
+          "width": 3236268.0,
+          "height": 731520.0,
+          "z_order": 12,
+          "text": "FPN + ResNet50: Looked good on paper - turned out it was built for a different job",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "FPN + ResNet50: Looked good on paper - turned out it was built for a different job",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 13.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_13",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 456722.0,
+          "top": 5265007.0,
+          "width": 7695054.0,
+          "height": 896112.0,
+          "z_order": 13,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_14",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 731042.0,
+          "top": 5438743.0,
+          "width": 548640.0,
+          "height": 548640.0,
+          "z_order": 14,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_15",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 851743.0,
+          "top": 5559444.0,
+          "width": 307238.0,
+          "height": 307238.0,
+          "z_order": 15,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_15_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_16",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1508282.0,
+          "top": 5356447.0,
+          "width": 5120640.0,
+          "height": 731520.0,
+          "z_order": 16,
+          "text": "Back to a simple model",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Back to a simple model",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_17",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4644196.0,
+          "top": 5347303.0,
+          "width": 3244935.0,
+          "height": 731520.0,
+          "z_order": 17,
+          "text": "Simple model worked better for our goal",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Simple model worked better for our goal",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 13.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_18",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 456722.0,
+          "top": 4177426.0,
+          "width": 7695054.0,
+          "height": 896112.0,
+          "z_order": 18,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_19",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 731042.0,
+          "top": 4332385.0,
+          "width": 548640.0,
+          "height": 548640.0,
+          "z_order": 19,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_20",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 851743.0,
+          "top": 4462230.0,
+          "width": 307238.0,
+          "height": 307238.0,
+          "z_order": 20,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_20_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_21",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1508282.0,
+          "top": 4250089.0,
+          "width": 5120640.0,
+          "height": 731520.0,
+          "z_order": 21,
+          "text": "Discovered the real problem",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Discovered the real problem",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_22",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4644196.0,
+          "top": 4240945.0,
+          "width": 3244935.0,
+          "height": 731520.0,
+          "z_order": 22,
+          "text": "It wasn't the model at all - it was how the chips were created",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "It wasn't the model at all - it was how the chips were created",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 13.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_23",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 23,
+          "text": "Model Architecture",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Model Architecture",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_24",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 456722.0,
+          "top": 1049730.0,
+          "width": 7695056.0,
+          "height": 896112.0,
+          "z_order": 24,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_25",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 731042.0,
+          "top": 1223466.0,
+          "width": 548640.0,
+          "height": 548640.0,
+          "z_order": 25,
+          "text": "-",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": " -",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_26",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1508282.0,
+          "top": 1141170.0,
+          "width": 5120640.0,
+          "height": 731520.0,
+          "z_order": 26,
+          "text": "Initial binning models",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Initial binning models",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_27",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4644196.0,
+          "top": 1141170.0,
+          "width": 3244935.0,
+          "height": 731520.0,
+          "z_order": 27,
+          "text": "Saw that results were possible, but accuracy was not satisfactory",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Saw that results were possible, but accuracy was not satisfactory",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 13.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_28",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 8380376.0,
+          "top": 917211.0,
+          "width": 3354900.0,
+          "height": 5233645.0,
+          "z_order": 28
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_29",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9398421.0,
+          "top": 1159085.0,
+          "width": 676915.0,
+          "height": 676915.0,
+          "z_order": 29,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_17_shape_29_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_18",
+      "slide_index": 18,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 1703169.0,
+          "top": 995835.0,
+          "width": 4305938.0,
+          "height": 4866328.0,
+          "z_order": 0
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "18",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6188087.0,
+          "top": 926822.0,
+          "width": 4297161.0,
+          "height": 5004355.0,
+          "z_order": 4,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_4_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 2655500.0,
+          "top": 4561841.0,
+          "width": 350196.0,
+          "height": 156075.0,
+          "z_order": 5,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 3658800.0,
+          "top": 4561841.0,
+          "width": 350196.0,
+          "height": 156075.0,
+          "z_order": 6,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_7",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4656865.0,
+          "top": 4561841.0,
+          "width": 350196.0,
+          "height": 156075.0,
+          "z_order": 7,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7177307.0,
+          "top": 4588511.0,
+          "width": 350196.0,
+          "height": 156075.0,
+          "z_order": 8,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_9",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8166527.0,
+          "top": 4588511.0,
+          "width": 350196.0,
+          "height": 156075.0,
+          "z_order": 9,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9187516.0,
+          "top": 4588511.0,
+          "width": 350196.0,
+          "height": 156075.0,
+          "z_order": 10,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_11",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 2637768.0,
+          "top": 4475829.0,
+          "width": 530903.0,
+          "height": 307777.0,
+          "z_order": 11,
+          "text": "13",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "13",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_12",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 3639981.0,
+          "top": 4485989.0,
+          "width": 530903.0,
+          "height": 307777.0,
+          "z_order": 12,
+          "text": "33",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "33",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_13",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 4652354.0,
+          "top": 4485989.0,
+          "width": 530903.0,
+          "height": 307777.0,
+          "z_order": 13,
+          "text": "21",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "21",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_14",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 7168415.0,
+          "top": 4512659.0,
+          "width": 530903.0,
+          "height": 307777.0,
+          "z_order": 14,
+          "text": "17",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "17",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_15",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 8157624.0,
+          "top": 4512659.0,
+          "width": 530903.0,
+          "height": 307777.0,
+          "z_order": 15,
+          "text": "17",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "17",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_16",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 9163202.0,
+          "top": 4512659.0,
+          "width": 530903.0,
+          "height": 307777.0,
+          "z_order": 16,
+          "text": "17",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "17",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_17",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 2396890.0,
+          "top": 5686013.0,
+          "width": 7572010.0,
+          "height": 731520.0,
+          "z_order": 17,
+          "text": "RCS sums the return over an area, so a consistent chip size varies the area covered, which gives inconsistent values.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "RCS sums the return over an area, so a consistent chip size varies the area covered, which gives inconsistent values.",
+                  "bold": null,
+                  "italic": true,
+                  "font_size": 12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_18",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 18,
+          "text": "Solution: Pixel to Ground",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Solution: Pixel to Ground",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_19",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1889744.0,
+          "top": 5203698.0,
+          "width": 251476.0,
+          "height": 115679.0,
+          "z_order": 19,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_19_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_20",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1847834.0,
+          "top": 5478149.0,
+          "width": 439191.0,
+          "height": 142644.0,
+          "z_order": 20,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_20_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_21",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1901293.0,
+          "top": 5312776.0,
+          "width": 167656.0,
+          "height": 189524.0,
+          "z_order": 21,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_21_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_22",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1941935.0,
+          "top": 5327826.0,
+          "width": 129240.0,
+          "height": 174474.0,
+          "z_order": 22,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_22_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_23",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 5335905.0,
+          "top": 5158282.0,
+          "width": 426811.0,
+          "height": 164905.0,
+          "z_order": 23,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_23_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_24",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 5460859.0,
+          "top": 5461475.0,
+          "width": 334152.0,
+          "height": 152731.0,
+          "z_order": 24,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_24_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_25",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 5595106.0,
+          "top": 5294906.0,
+          "width": 131324.0,
+          "height": 189524.0,
+          "z_order": 25,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_25_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_26",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 5574235.0,
+          "top": 5327826.0,
+          "width": 129240.0,
+          "height": 174474.0,
+          "z_order": 26,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_18_shape_26_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_19",
+      "slide_index": 19,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "RCS Prediction: Chipped by Ground Area",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "RCS Prediction: ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "Chipped",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " by Ground Area",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "19",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 4193670.0,
+          "top": 4808719.0,
+          "width": 3823480.0,
+          "height": 646331.0,
+          "z_order": 4,
+          "text": "True RCS: 26.63\nPredicted RCS: 24.5",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "True RCS: 26.63",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Predicted RCS: 24.5",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 554845.0,
+          "top": 4808719.0,
+          "width": 3823480.0,
+          "height": 646331.0,
+          "z_order": 5,
+          "text": "True RCS: 34.95\nPredicted RCS: 34.8",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "True RCS: 34.95",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Predicted RCS: 34.8",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_6",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 7832495.0,
+          "top": 4808718.0,
+          "width": 3823480.0,
+          "height": 646331.0,
+          "z_order": 6,
+          "text": "True RCS: 17.87\nPredicted RCS: 17.5",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "True RCS: 17.87",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Predicted RCS: 17.5",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1005329.0,
+          "top": 2153998.0,
+          "width": 1461256.0,
+          "height": 2573081.0,
+          "z_order": 7,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_7_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4634743.0,
+          "top": 2142458.0,
+          "width": 1461256.0,
+          "height": 2573081.0,
+          "z_order": 8,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_8_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_9",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8282979.0,
+          "top": 2142458.0,
+          "width": 1461256.0,
+          "height": 2573081.0,
+          "z_order": 9,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_9_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_10",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9746687.0,
+          "top": 2142457.0,
+          "width": 1456352.0,
+          "height": 2573081.0,
+          "z_order": 10,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_10_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_11",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6095999.0,
+          "top": 2142458.0,
+          "width": 1456352.0,
+          "height": 2573081.0,
+          "z_order": 11,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_11_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_12",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 2468224.0,
+          "top": 2153998.0,
+          "width": 1459617.0,
+          "height": 2573081.0,
+          "z_order": 12,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_12_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_13",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4007996.0,
+          "top": 5602050.0,
+          "width": 4176005.0,
+          "height": 632012.0,
+          "z_order": 13,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_19_shape_13_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_20",
+      "slide_index": 20,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Final Model Performance",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Final Model Performance",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 577759.0,
+          "top": 4060320.0,
+          "width": 11278551.0,
+          "height": 1795255.0,
+          "z_order": 1,
+          "text": "Strong correlation between predicted and measured RCS values.\nModel generalizes to unseen data with some expected performance degradation.\nRCS can be estimated directly from SAR imagery without requiring full SICD processing.",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Strong correlation between predicted and measured RCS values.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Model generalizes to unseen data with some expected performance degradation.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "RCS can be estimated directly from SAR imagery without requiring full SICD processing.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "20",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1010983.0,
+          "top": 1552327.0,
+          "width": 10170034.0,
+          "height": 528826.0,
+          "z_order": 5,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1010983.0,
+          "top": 2173450.0,
+          "width": 10170034.0,
+          "height": 1702275.0,
+          "z_order": 6,
+          "image_id": "Manmari_Final_Intern_Brief.pptx_slide_20_shape_6_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_21",
+      "slide_index": 21,
+      "layout_name": "End Slide with Legal",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_21_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1571105.0,
+          "width": 4493750.0,
+          "height": 1795550.0,
+          "z_order": 0,
+          "text": "Thank You",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Thank You",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_21_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 3564366.0,
+          "top": -2.0,
+          "width": 8477739.0,
+          "height": 6858001.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_21_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8898665.0,
+          "top": 6407579.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_21_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "21",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_21_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "National Security Solutions Internship | 2025",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2025",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_22",
+      "slide_index": 22,
+      "layout_name": "Chapter Break - Light",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_22_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459146.0,
+          "top": 1784150.0,
+          "width": 4613598.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "Questions?",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions?",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_22_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_22_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_22_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "22",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Manmari_Final_Intern_Brief.pptx_slide_23",
+      "slide_index": 23,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_23_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 0,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_23_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_23_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "23",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Manmari_Final_Intern_Brief.pptx_slide_23_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 2694890.0,
+          "top": 965201.0,
+          "width": 6802220.0,
+          "height": 5096678.0,
+          "z_order": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4074 @@
+{
+  "schema_version": "ir.v2",
+  "metadata": {
+    "filename": "Nicholas_Tamassia_Final_2026.pptx",
+    "title": "KBR - 16x9 Presentation Template",
+    "author": "Nicholas Tamassia",
+    "author_source": "slide_presenter",
+    "created": "2025-01-06 22:25:21",
+    "modified": "2026-08-06 20:23:10",
+    "slide_count": 12
+  },
+  "slides": [
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_1",
+      "slide_index": 1,
+      "layout_name": "1_Title Slide - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_1_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "CENTER_TITLE (3)",
+          "left": 419075.0,
+          "top": 750197.0,
+          "width": 6619881.0,
+          "height": 1954090.0,
+          "z_order": 0,
+          "text": "SysML v2-AFSIM\u000bIntegration",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                },
+                {
+                  "text": " v2-AFSIM",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                },
+                {
+                  "text": "Integration",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 38.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_1_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "SUBTITLE (4)",
+          "left": 419073.0,
+          "top": 2872059.0,
+          "width": 5045081.0,
+          "height": 953702.0,
+          "z_order": 1,
+          "text": "Presented by Nicholas Tamassia |\nAugust 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Presented by Nicholas Tamassia |",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "August 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_1_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 4536178.0,
+          "top": -981.0,
+          "width": 7653017.0,
+          "height": 6862398.0,
+          "z_order": 2
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_1_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8915246.0,
+          "top": 6408461.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_1_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "1",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_1_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "National Security Solutions Internship | 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_2",
+      "slide_index": 2,
+      "layout_name": "Agenda - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_2_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1186961.0,
+          "width": 2425144.0,
+          "height": 483577.0,
+          "z_order": 0,
+          "text": "Agenda",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Agenda",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_2_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_2_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_2_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_2_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4510454.0,
+          "top": 1186962.0,
+          "width": 7224820.0,
+          "height": 4929139.0,
+          "z_order": 4,
+          "text": "Introduction\nAbout Me\nPurpose\nProject Summary & Objectives\nBackground\nProject Overview\nIntroduce new Tools & Software\nProject Details\nStatus\nChallenges\nClosing\nFuture Implementation\nQuestions",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "About Me",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Purpose",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Summary & Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Background",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Project Overview",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Introduce new Tools & Software",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Details",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Status",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Challenges",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Closing",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "F",
+              "runs": [
+                {
+                  "text": "Future Implementation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_2_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 459146.0,
+          "top": 1754925.0,
+          "width": 2433524.0,
+          "height": 1115459.0,
+          "z_order": 5,
+          "text": "August 6, 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "August 6, 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3",
+      "slide_index": 3,
+      "layout_name": "Two Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Introduction",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 456723.0,
+          "top": 963599.0,
+          "width": 6315013.0,
+          "height": 5172789.0,
+          "z_order": 1,
+          "text": "About me\nRecent graduate of James Madison University with a major in Computer Science\nAvid software developer. Outside of KBR I develop low-level, performant systems software.\n\nPurpose\nGain experience with modern systems engineering tools.\nDevelop a deeper understanding of government contracting and the intelligence community.\nBring my software engineering perspective to a system engineering-focused project.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "About me",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Recent graduate of James Madison University with a major in Computer Science",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Avid software developer. Outside of KBR I develop low-level, performant systems software.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Purpose",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "G",
+              "runs": [
+                {
+                  "text": "Gain experience with modern systems engineering tools.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Develop a deeper understanding of government contracting and the intelligence community.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Bring my software engineering perspective to a system engineering-focused project.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3_shape_2",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6638925.0,
+          "top": 1514666.0,
+          "width": 5553075.0,
+          "height": 3590925.0,
+          "z_order": 2,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3_shape_2_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_3_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 11308256.0,
+          "top": 6390589.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "3",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4",
+      "slide_index": 4,
+      "layout_name": "Two Content with Images",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Background",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Background",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 6212266.0,
+          "top": 4687236.0,
+          "width": 5520219.0,
+          "height": 1489727.0,
+          "z_order": 1,
+          "text": "While AFSIM currently has rudimentary integration with SysML v1, there is currently no support for v2.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "While AFSIM currently has rudimentary integration with ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v1, there is currently no support for v2.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 3446717.0,
+          "top": 974829.0,
+          "width": 2503398.0,
+          "height": 832174.0,
+          "z_order": 2,
+          "text": "Systems Modeling Language (SysML)",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Systems Modeling Language (",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": ")",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "4",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 3446717.0,
+          "top": 1887523.0,
+          "width": 2503397.0,
+          "height": 2631690.0,
+          "z_order": 6,
+          "text": "Standard language for Model-Based Systems Engineering.\nModels serve as \u201csource of truth\u201d for engineering project.\nCaptures system requirements, architecture, and behavior.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Standard language for Model-Based Systems Engineering.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Models serve as \u201csource of truth\u201d for engineering project.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Captures system requirements, architecture, and behavior.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 456724.0,
+          "top": 4687236.0,
+          "width": 5493390.0,
+          "height": 1489727.0,
+          "z_order": 7,
+          "text": "SysML v2, the next generation of the Systems Modeling Language, was recently introduced by the Object Management Group (OMG).\nGoal of improving model interoperability, usability, and tool integration.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2, the next generation of the Systems Modeling Language, was recently introduced by the Object Management Group (OMG).",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Goal of improving model interoperability, usability, and tool integration.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 9201564.0,
+          "top": 974829.0,
+          "width": 2533019.0,
+          "height": 832174.0,
+          "z_order": 8,
+          "text": "Advanced Framework for Simulation, Integration, and Modeling (AFSIM)",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Advanced Framework for Simulation, Integration, and Modeling (AFSIM)",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 9201565.0,
+          "top": 1887523.0,
+          "width": 2523056.0,
+          "height": 2631690.0,
+          "z_order": 9,
+          "text": "Government owned military simulation framework (AFRL).\nEnables the modeling, analysis, and visualization of wargaming scenarios\nCustom language for scripting and building scenarios",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Government owned military simulation framework (AFRL).",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Enables the modeling, analysis, and visualization of wargaming scenarios",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Custom language for scripting and building scenarios",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_10",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 456724.0,
+          "top": 972587.0,
+          "width": 2782437.0,
+          "height": 3544383.0,
+          "z_order": 10
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_4_shape_11",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 6210766.0,
+          "top": 972587.0,
+          "width": 2782437.0,
+          "height": 3544383.0,
+          "z_order": 11
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5",
+      "slide_index": 5,
+      "layout_name": "Multi Picture",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 8964807.0,
+          "top": 3574866.0,
+          "width": 2782437.0,
+          "height": 2555326.0,
+          "z_order": 0
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 8964807.0,
+          "top": 972588.0,
+          "width": 2782437.0,
+          "height": 2555326.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 469784.0,
+          "top": 1040985.0,
+          "width": 5550016.0,
+          "height": 612397.0,
+          "z_order": 2,
+          "text": "Integrating SysML v2 with AFSIM",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Integrating ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 with AFSIM",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 3,
+          "text": "Project Summary",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Project Summary",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 469784.0,
+          "top": 1652955.0,
+          "width": 5550016.0,
+          "height": 4477238.0,
+          "z_order": 4,
+          "text": "Promote MBSE adoption by demonstrating SysML integration with AFSIM, a widely used modeling and simulation tool within the intelligence community.\nDemonstrate advantages of MBSE by implementing the DoD Reference Architecture in the SysML language.\nExplore how transitioning to SysML v2 can improve KBR\u2019s many existing SysML v1 based workflows.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Promote MBSE adoption by demonstrating ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " integration with AFSIM, a widely used modeling and simulation tool within the intelligence community.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Demonstrate advantages of MBSE by implementing the DoD Reference Architecture in the ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " language.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Explore how transitioning to ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 can improve KBR\u2019s many existing ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v1 based workflows.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 6,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 7,
+          "text": "5",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7186469.0,
+          "top": 1969824.0,
+          "width": 757090.0,
+          "height": 734602.0,
+          "z_order": 8,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_8_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_9",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7285277.0,
+          "top": 3166683.0,
+          "width": 576406.0,
+          "height": 524633.0,
+          "z_order": 9,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_9_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_10",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7243990.0,
+          "top": 4153573.0,
+          "width": 634001.0,
+          "height": 634001.0,
+          "z_order": 10,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_10_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_11",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6917316.0,
+          "top": 5206114.0,
+          "width": 1422539.0,
+          "height": 659987.0,
+          "z_order": 11,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_11_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_12",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 7565014.0,
+          "top": 1726500.0,
+          "width": 0,
+          "height": 243324.0,
+          "z_order": 12
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_13",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 7565014.0,
+          "top": 2704426.0,
+          "width": 0,
+          "height": 370192.0,
+          "z_order": 13
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_14",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 7560991.0,
+          "top": 3783381.0,
+          "width": 4023.0,
+          "height": 370192.0,
+          "z_order": 14
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_15",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 7560990.0,
+          "top": 4787574.0,
+          "width": 1.0,
+          "height": 546426.0,
+          "z_order": 15
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_16",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 10914143.0,
+          "top": 3104805.0,
+          "width": 788225.0,
+          "height": 365697.0,
+          "z_order": 16,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_16_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_17",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 11255455.0,
+          "top": 5682026.0,
+          "width": 446913.0,
+          "height": 406771.0,
+          "z_order": 17,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_17_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_18",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7311276.0,
+          "top": 1040985.0,
+          "width": 499428.0,
+          "height": 734603.0,
+          "z_order": 18,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_5_shape_18_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6",
+      "slide_index": 6,
+      "layout_name": "Two Content with Images",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "The Transition to SysML v2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "The Transition to ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 6212266.0,
+          "top": 4687236.0,
+          "width": 5520219.0,
+          "height": 1489727.0,
+          "z_order": 1,
+          "text": "The release of SysML v2 has driven a clear shift toward a more open tooling ecosystem.\nModels can now be authored in any text editor and exchanged freely across compatible tools, such as Git for version control.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "The release of ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 has driven a clear shift toward a more open tooling ecosystem.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Models can now be authored in any text editor and exchanged freely across compatible tools, such as Git for version control.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 3446717.0,
+          "top": 974829.0,
+          "width": 2238091.0,
+          "height": 655563.0,
+          "z_order": 2,
+          "text": "Shortcomings of SysML v1",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Shortcomings of ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v1",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "6",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 3446717.0,
+          "top": 1802923.0,
+          "width": 2503397.0,
+          "height": 2449902.0,
+          "z_order": 6,
+          "text": "No standard implementation or API\nVendor Lock-In & Proprietary Ecosystems\nCross-platform integration dependent on vendors providing interoperability solutions.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "No standard implementation or API",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Vendor Lock-In & Proprietary Ecosystems",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Cross-platform integration dependent on vendors providing interoperability solutions.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 456724.0,
+          "top": 4687236.0,
+          "width": 5493390.0,
+          "height": 1489727.0,
+          "z_order": 7,
+          "text": "A key limitation of SysML v1 is the proprietary nature of its tool ecosystem.\nWithin the CATIA/No Magic ecosystem, users have traditionally depended on Cameo for modeling and Teamwork Cloud for version control.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "A key limitation of ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v1 is the proprietary nature of its tool ecosystem.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Within the CATIA/No Magic ecosystem, users have traditionally depended on Cameo for modeling and Teamwork Cloud for version control.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 9201565.0,
+          "top": 974829.0,
+          "width": 2106692.0,
+          "height": 655563.0,
+          "z_order": 8,
+          "text": "Advantages of SysML v2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Advantages of ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 9201565.0,
+          "top": 1802923.0,
+          "width": 2523056.0,
+          "height": 2251495.0,
+          "z_order": 9,
+          "text": "Standardized Textual Notation\nStandardized API enables software interoperability.\nSystems-as-Code paradigm\nWorks well with LLMs",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Standardized Textual Notation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Standardized API enables software interoperability.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Systems-as-Code paradigm",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Works well with LLMs",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_10",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 456724.0,
+          "top": 972587.0,
+          "width": 2782437.0,
+          "height": 3544383.0,
+          "z_order": 10
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_11",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 6210766.0,
+          "top": 972587.0,
+          "width": 2782437.0,
+          "height": 3544383.0,
+          "z_order": 11
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_12",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 2582108.0,
+          "top": 3805419.0,
+          "width": 576406.0,
+          "height": 576406.0,
+          "z_order": 12,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_12_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_6_shape_13",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 8470955.0,
+          "top": 3808087.0,
+          "width": 730610.0,
+          "height": 696333.0,
+          "z_order": 13
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7",
+      "slide_index": 7,
+      "layout_name": "Three Column",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 8168871.0,
+          "top": 1477432.0,
+          "width": 3570936.0,
+          "height": 1951560.0,
+          "z_order": 0
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 467778.0,
+          "top": 1477432.0,
+          "width": 3570936.0,
+          "height": 1951560.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 4335103.0,
+          "top": 1477432.0,
+          "width": 3570936.0,
+          "height": 1951560.0,
+          "z_order": 2
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 473669.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 493445.0,
+          "z_order": 3,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": " ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 4340994.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 493445.0,
+          "z_order": 4,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": " ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 8174762.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 493445.0,
+          "z_order": 5,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": " ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 467777.0,
+          "top": 3428993.0,
+          "width": 3570935.0,
+          "height": 2655924.0,
+          "z_order": 6,
+          "text": "Automatically generate always-in-sync, interactive diagrams from SysML v2 directly in         VS Code.\nAutocomplete, real-time validation, code navigation, and full language support.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Automatically generate always-in-sync, interactive diagrams from ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 directly in         VS Code.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Autocomplete, real-time validation, code navigation, and full language support.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4335103.0,
+          "top": 3428993.0,
+          "width": 3570934.0,
+          "height": 2655924.0,
+          "z_order": 7,
+          "text": "Python library for parsing, validating, and evaluating SysML v2 models.\nProvides the core integration layer, transforming SysML v2 models into navigable Python objects for tooling and automation.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Python library for parsing, validating, and evaluating ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 models.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Provides the core integration layer, transforming ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 models into navigable Python objects for tooling and automation.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 8167554.0,
+          "top": 3428993.0,
+          "width": 3570934.0,
+          "height": 2655924.0,
+          "z_order": 8,
+          "text": "Provides a package manager for building and distributing reusable SysML v2 libraries.\nA self-hosted package index enables centralized storage and sharing of self-contained SysML v2 packages.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Provides a package manager for building and distributing reusable ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 libraries.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "A self-hosted package index enables centralized storage and sharing of self-contained ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 packages.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 9,
+          "text": "Systems-as-Code tools",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Systems-as-Code tools",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_10",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 10,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_11",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 11,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_12",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 12,
+          "text": "7",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_13",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8238262.0,
+          "top": 1034975.0,
+          "width": 1397963.0,
+          "height": 371334.0,
+          "z_order": 13,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_13_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_14",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 530649.0,
+          "top": 1032451.0,
+          "width": 1285820.0,
+          "height": 366346.0,
+          "z_order": 14,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_14_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_15",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 1755344.0,
+          "top": 1029534.0,
+          "width": 1403213.0,
+          "height": 461665.0,
+          "z_order": 15,
+          "text": "Modeler",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Modeler",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 23.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_16",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 4394371.0,
+          "top": 1041792.0,
+          "width": 1285820.0,
+          "height": 366346.0,
+          "z_order": 16,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_16_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_7_shape_17",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 5608052.0,
+          "top": 1042075.0,
+          "width": 1930756.0,
+          "height": 461665.0,
+          "z_order": 17,
+          "text": "Automator",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Automator",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 23.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8",
+      "slide_index": 8,
+      "layout_name": "Picture with Caption",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 6137031.0,
+          "top": 963599.0,
+          "width": 5610214.0,
+          "height": 5172789.0,
+          "z_order": 0
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 469784.0,
+          "top": 974310.0,
+          "width": 5542604.0,
+          "height": 612397.0,
+          "z_order": 1,
+          "text": "DoDAF for Modeling Ground & Space Systems",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "DoDAF for Modeling Ground & Space Systems",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 2,
+          "text": "Reference Architecture",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Reference Architecture",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 469784.0,
+          "top": 1457864.0,
+          "width": 5550016.0,
+          "height": 4672329.0,
+          "z_order": 3,
+          "text": "Transitioning Cameo Models\nCEA 2026x provides an automated SysML v1 \u2192 SysML v2 conversion utility.\nRapid model migration, but generated models required significant cleanup, including correcting missing multiplicities and constraints, as well as reducing excessive FQNs and \u2018occurrence\u2019 elements.\nManually refactored to address modeling gaps and improve maintainability.\nFinal SysML v2 reference architecture: ~4000 lines.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Transitioning Cameo Models",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "CEA 2026x provides an automated ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v1 \u2192 ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 conversion utility.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "R",
+              "runs": [
+                {
+                  "text": "Rapid model migration, but generated models required significant cleanup, including correcting missing multiplicities and constraints, as well as reducing excessive FQNs and \u2018occurrence\u2019 elements.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "Manually refactored to address modeling gaps and improve maintainability.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "F",
+              "runs": [
+                {
+                  "text": "Final ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 reference architecture: ~4000 lines.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_8_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 6,
+          "text": "8",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9",
+      "slide_index": 9,
+      "layout_name": "Picture with Caption",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_0",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6349041.0,
+          "top": 1000663.0,
+          "width": 5650301.0,
+          "height": 5129529.0,
+          "z_order": 0,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_1",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6510417.0,
+          "top": 2044462.0,
+          "width": 5345893.0,
+          "height": 3893710.0,
+          "z_order": 1,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 469784.0,
+          "top": 1017444.0,
+          "width": 5542604.0,
+          "height": 362782.0,
+          "z_order": 2,
+          "text": "SysMLv2 Repositories on Azure DevOps",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "SysMLv2 Repositories on Azure DevOps",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 3,
+          "text": "SysML v2 DevOps",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 DevOps",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 469784.0,
+          "top": 1454548.0,
+          "width": 5550016.0,
+          "height": 2032635.0,
+          "z_order": 4,
+          "text": "Teams can collaborate on the same SysML v2 model repository concurrently using Git-based workflows.\nSysML v2 models can be integrated directly into existing software development pipelines.\nSingle platform for models and software improves collaboration between systems and software engineering teams.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Teams can collaborate on the same ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 model repository concurrently using Git-based workflows.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 models can be integrated directly into existing software development pipelines.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Single platform for models and software improves collaboration between systems and software engineering teams.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 6,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 7,
+          "text": "9",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_8",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 8041521.0,
+          "top": 4649195.0,
+          "width": 944194.0,
+          "height": 927952.0,
+          "z_order": 8
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_9",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8033943.0,
+          "top": 2341735.0,
+          "width": 802400.0,
+          "height": 770352.0,
+          "z_order": 9,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_9_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_10",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9607262.0,
+          "top": 2515396.0,
+          "width": 1701593.0,
+          "height": 536340.0,
+          "z_order": 10,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 10117107.0,
+          "top": 1837618.0,
+          "width": 670403.0,
+          "height": 478364.0,
+          "z_order": 11,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_12",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9766611.0,
+          "top": 2581992.0,
+          "width": 1397963.0,
+          "height": 371334.0,
+          "z_order": 12,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_12_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_13",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 11122570.0,
+          "top": 2226740.0,
+          "width": 607708.0,
+          "height": 479936.0,
+          "z_order": 13,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_13_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_14",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 10937263.0,
+          "top": 1094362.0,
+          "width": 671499.0,
+          "height": 671499.0,
+          "z_order": 14,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_14_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_15",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 9846644.0,
+          "top": 5770414.0,
+          "width": 1871846.0,
+          "height": 276999.0,
+          "z_order": 15,
+          "text": "Company Intranet",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Company Intranet",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_16",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 10461461.0,
+          "top": 1430111.0,
+          "width": 475803.0,
+          "height": 388141.0,
+          "z_order": 16
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_17",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 10194375.0,
+          "top": 1818253.0,
+          "width": 534169.0,
+          "height": 463225.0,
+          "z_order": 17,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_17_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_18",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 10369333.0,
+          "top": 2395079.0,
+          "width": 197155.0,
+          "height": 210026.0,
+          "z_order": 18,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_19",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 6855142.0,
+          "top": 4193652.0,
+          "width": 521864.0,
+          "height": 497381.0,
+          "z_order": 19
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_20",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6763652.0,
+          "top": 3510080.0,
+          "width": 586463.0,
+          "height": 586463.0,
+          "z_order": 20,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_20_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_21",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 10422552.0,
+          "top": 2807727.0,
+          "width": 1098871.0,
+          "height": 246221.0,
+          "z_order": 21,
+          "text": "Server",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Server",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 10.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_22",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 9763741.0,
+          "top": 4856484.0,
+          "width": 1397963.0,
+          "height": 371334.0,
+          "z_order": 22,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_22_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_23",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 10436934.0,
+          "top": 5090845.0,
+          "width": 1098871.0,
+          "height": 246221.0,
+          "z_order": 23,
+          "text": "Client",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Client",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 10.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_24",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 7324483.0,
+          "top": 4329538.0,
+          "width": 449441.0,
+          "height": 984636.0,
+          "z_order": 24
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_25",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 10544324.0,
+          "top": 3051736.0,
+          "width": 4664.0,
+          "height": 1813374.0,
+          "z_order": 25
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_26",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 10379417.0,
+          "top": 3051736.0,
+          "width": 11027.0,
+          "height": 1813374.0,
+          "z_order": 26
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_27",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 10159076.0,
+          "top": 3632723.0,
+          "width": 586463.0,
+          "height": 643131.0,
+          "z_order": 27
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_28",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 8512777.0,
+          "top": 3112087.0,
+          "width": 3760.0,
+          "height": 1537108.0,
+          "z_order": 28
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_29",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 8331628.0,
+          "top": 3112087.0,
+          "width": 3760.0,
+          "height": 1537108.0,
+          "z_order": 29
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_30",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8241817.0,
+          "top": 3649975.0,
+          "width": 360982.0,
+          "height": 378558.0,
+          "z_order": 30,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_31",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8144528.0,
+          "top": 3549791.0,
+          "width": 576407.0,
+          "height": 576407.0,
+          "z_order": 31,
+          "image_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_31_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_32",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 456724.0,
+          "top": 3690900.0,
+          "width": 5542604.0,
+          "height": 362782.0,
+          "z_order": 32,
+          "text": "Local Sysand Package Repository",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Local ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "Sysand",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " Package Repository",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_33",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 456724.0,
+          "top": 4128004.0,
+          "width": 5550016.0,
+          "height": 2112473.0,
+          "z_order": 33,
+          "text": "Finalized Sysand packages are stored and distributed through a local Sysand repository.\nSystems engineers can easily pull and reuse approved packages across models.\nA complete alternative to traditional Cameo + Teamwork Cloud workflow \u2013 the approach I\u2019ve used to develop the reference architecture this summer.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Finalized ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "Sysand",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " packages are stored and distributed through a local ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "Sysand",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " repository.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Systems engineers can easily pull and reuse approved packages across models.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "A complete alternative to traditional Cameo + Teamwork Cloud workflow \u2013 the approach I\u2019ve used to develop the reference architecture this summer.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_34",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 10461460.0,
+          "top": 2281478.0,
+          "width": 4133.0,
+          "height": 300514.0,
+          "z_order": 34
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_9_shape_35",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 8836285.0,
+          "top": 5042151.0,
+          "width": 927456.0,
+          "height": 4426.0,
+          "z_order": 35
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10",
+      "slide_index": 10,
+      "layout_name": "Picture with Caption",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 6137031.0,
+          "top": 963599.0,
+          "width": 5610214.0,
+          "height": 5172789.0,
+          "z_order": 0
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 469784.0,
+          "top": 974310.0,
+          "width": 5542604.0,
+          "height": 612397.0,
+          "z_order": 1,
+          "text": "Programmatic AFSIM Scenario Generation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Programmatic AFSIM Scenario Generation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 2,
+          "text": "PyAFSIM",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "PyAFSIM",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 469784.0,
+          "top": 1466491.0,
+          "width": 5550016.0,
+          "height": 4663702.0,
+          "z_order": 3,
+          "text": "Python tool for generating AFSIM source files.\nConstructs AFSIM scenarios by recursively formatting a hierarchy of Python objects representing scenario elements.\nCurrent roadblock: Haven\u2019t had access to SysIDE Automator, preventing the conversion of plain-text SysML v2 models into the Python object structure needed by the generator.\nAlternate Approach:\nDevelop a native AFSIM plugin to leverage built-in simulation and platform creation utilities.\nEliminates need for external source-file generation.\nPlugin development resources and documentation not readily accessible to uncleared developers.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Python tool for generating AFSIM source files.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Constructs AFSIM scenarios by recursively formatting a hierarchy of Python objects representing scenario elements.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Current roadblock:",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " Haven\u2019t had access to ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysIDE",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " Automator, preventing the conversion of plain-text ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                },
+                {
+                  "text": " v2 models into the Python object structure needed by the generator.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Alternate Approach:",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Develop a native AFSIM plugin to leverage built-in simulation and platform creation utilities.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "E",
+              "runs": [
+                {
+                  "text": "Eliminates need for external source-file generation.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "Plugin development resources and documentation not readily accessible to uncleared developers.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_10_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 6,
+          "text": "10",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11",
+      "slide_index": 11,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_0",
+          "shape_type": "line",
+          "placeholder_type": null,
+          "left": 0,
+          "top": 3523232.0,
+          "width": 12192000.0,
+          "height": 0,
+          "z_order": 0
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 1,
+          "text": "Next Steps",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Next Steps",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "11",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_5",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 6417929.0,
+          "top": 2989026.0,
+          "width": 1060424.0,
+          "height": 1060424.0,
+          "z_order": 5,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_6",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 8119404.0,
+          "top": 2989026.0,
+          "width": 1060424.0,
+          "height": 1066032.0,
+          "z_order": 6,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_7",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 9820877.0,
+          "top": 2978957.0,
+          "width": 1060424.0,
+          "height": 1063229.0,
+          "z_order": 7
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_8",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 1310699.0,
+          "top": 2999997.0,
+          "width": 1060424.0,
+          "height": 1063229.0,
+          "z_order": 8,
+          "text": "",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_9",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 4713649.0,
+          "top": 2993870.0,
+          "width": 1063229.0,
+          "height": 1063229.0,
+          "z_order": 9
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_10",
+          "shape_type": "group",
+          "placeholder_type": null,
+          "left": 3012174.0,
+          "top": 2989026.0,
+          "width": 1060424.0,
+          "height": 1060424.0,
+          "z_order": 10
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_11",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 9299784.0,
+          "top": 1948149.0,
+          "width": 2092747.0,
+          "height": 794064.0,
+          "z_order": 11,
+          "text": "Demonstrate generated Red-Blue AFSIM scenario",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Demonstrate generated Red-Blue AFSIM scenario",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_12",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 5914410.0,
+          "top": 1948149.0,
+          "width": 2092747.0,
+          "height": 794064.0,
+          "z_order": 12,
+          "text": "Develop AFSIM plugin as PyAFSIM replacement",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Develop AFSIM plugin as ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": "PyAFSIM",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": " replacement",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_13",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 2529036.0,
+          "top": 1948149.0,
+          "width": 2092747.0,
+          "height": 794064.0,
+          "z_order": 13,
+          "text": "Finalize PyAFSIM prototype with SysIDE Automator",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Finalize ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": "PyAFSIM",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": " prototype with ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": "SysIDE",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": " Automator",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_14",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 7603607.0,
+          "top": 4250020.0,
+          "width": 2092747.0,
+          "height": 1027974.0,
+          "z_order": 14,
+          "text": "Complete Full run-through for scenario generation and simulation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Complete Full run-through for scenario generation and simulation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_15",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 4218233.0,
+          "top": 4250020.0,
+          "width": 2092747.0,
+          "height": 794064.0,
+          "z_order": 15,
+          "text": "Host SysML v2 package index on company network",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Host ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": "SysML",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                },
+                {
+                  "text": " v2 package index on company network",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_16",
+          "shape_type": "auto_shape",
+          "placeholder_type": null,
+          "left": 746291.0,
+          "top": 4250020.0,
+          "width": 2179315.0,
+          "height": 794064.0,
+          "z_order": 16,
+          "text": "Integrate local AI with SysMLv2 Reference Architecture",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Integrate local AI with SysMLv2 Reference Architecture",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_17",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 1569253.0,
+          "top": 3269337.0,
+          "width": 533400.0,
+          "height": 495300.0,
+          "z_order": 17
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_18",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8380254.0,
+          "top": 3260118.0,
+          "width": 543877.0,
+          "height": 543877.0,
+          "z_order": 18
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_11_shape_19",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6698651.0,
+          "top": 3290443.0,
+          "width": 495300.0,
+          "height": 457200.0,
+          "z_order": 19
+        }
+      ]
+    },
+    {
+      "slide_id": "Nicholas_Tamassia_Final_2026.pptx_slide_12",
+      "slide_index": 12,
+      "layout_name": "End Slide with Legal",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_12_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1571105.0,
+          "width": 4493750.0,
+          "height": 1795550.0,
+          "z_order": 0,
+          "text": "Questions?",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions?",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_12_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 3564366.0,
+          "top": -2.0,
+          "width": 8477739.0,
+          "height": 6858001.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_12_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8898665.0,
+          "top": 6407579.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_12_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "12",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "Nicholas_Tamassia_Final_2026.pptx_slide_12_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "National Security Solutions Internship | 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3952 @@
+{
+  "schema_version": "ir.v2",
+  "metadata": {
+    "filename": "ColeDetermanFinal.pptx",
+    "title": "KBR - 16x9 Presentation Template",
+    "author": "Cole Determan",
+    "author_source": "slide_presenter",
+    "created": "2025-01-06 22:25:21",
+    "modified": "2026-08-31 13:46:01",
+    "slide_count": 19
+  },
+  "slides": [
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_1",
+      "slide_index": 1,
+      "layout_name": "1_Title Slide - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_1_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "CENTER_TITLE (3)",
+          "left": 419073.0,
+          "top": 1024986.0,
+          "width": 5045081.0,
+          "height": 1954090.0,
+          "z_order": 0,
+          "text": "Solutions Architect Internship",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Solutions Architect Internship",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 44.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_1_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "SUBTITLE (4)",
+          "left": 345921.0,
+          "top": 3462722.0,
+          "width": 5045081.0,
+          "height": 953702.0,
+          "z_order": 1,
+          "text": "Presented by Cole Determan | August 2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Presented by Cole Determan | August 2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 20.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_1_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 4412807.0,
+          "top": -8238.0,
+          "width": 7653017.0,
+          "height": 6862398.0,
+          "z_order": 2
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_1_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8915246.0,
+          "top": 6408461.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_1_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "1",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_1_shape_5",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "National Security Solutions Internship | 2025",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2025",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_2",
+      "slide_index": 2,
+      "layout_name": "Agenda - Opt2",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_2_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1186961.0,
+          "width": 2425144.0,
+          "height": 483577.0,
+          "z_order": 0,
+          "text": "Agenda",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Agenda",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_2_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_2_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_2_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "2",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_2_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4510454.0,
+          "top": 1186962.0,
+          "width": 7224820.0,
+          "height": 4929139.0,
+          "z_order": 4,
+          "text": "Introduction\nAbout Me\nProjects Summary & Objectives\nInternship Timeline\nSolution Continuum\nAI Orbit\nBoE Tool Documentation\nContract Analysis & Automation\nClosing\nLessons Learned\nBusiness Impact\nQuestions",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Introduction",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "About Me",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Projects Summary & Objectives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Internship Timeline",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Solution Continuum",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "AI Orbit",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "BoE Tool Documentation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Contract Analysis & Automation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Closing",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Lessons Learned",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Business Impact",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_2_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 459146.0,
+          "top": 1754925.0,
+          "width": 2433524.0,
+          "height": 1115459.0,
+          "z_order": 5,
+          "text": "8/6/2026",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "8/6/2026",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_3",
+      "slide_index": 3,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456723.0,
+          "top": 41966.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "ABOUT ME",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "ABOUT ME",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 24.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 877825.0,
+          "top": 1033272.0,
+          "width": 5599176.0,
+          "height": 5167991.0,
+          "z_order": 1,
+          "text": "Cole Determan\nM.Eng Candidate | Solution Architect Intern \n\n   Virginia Tech University\nMaster of Engineering (M.Eng) Candidate \nJames Madison University\nB.S. in Computer Science Graduate\n\nInternship Experience\nSolution Architect Intern supporting multiple projects\nMentored by Chris Rupp\nSupport AI Orbit, BoE tool documentation, Solution Continuum & Contract Analysis & Automation \u000b\nOutside of the Office\nLifting \nBasketball\nVideo Games",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Cole Determan",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "M.Eng",
+                  "bold": null,
+                  "italic": true,
+                  "font_size": null
+                },
+                {
+                  "text": " Candidate | Solution Architect Intern ",
+                  "bold": null,
+                  "italic": true,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "   Virginia Tech University",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "Master of Engineering (",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                },
+                {
+                  "text": "M.Eng",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                },
+                {
+                  "text": ") Candidate ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "J",
+              "runs": [
+                {
+                  "text": "James Madison University",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "B.S. in Computer Science Graduate",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Internship Experience",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Solution Architect Intern supporting multiple projects",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "Mentored by Chris Rupp",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Support AI Orbit, BoE tool documentation, Solution Continuum & Contract Analysis & Automation ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "O",
+              "runs": [
+                {
+                  "text": "Outside of the Office",
+                  "bold": true,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Lifting ",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Basketball",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "V",
+              "runs": [
+                {
+                  "text": "Video Games",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "3",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_5",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 7606839.0,
+          "top": 1220361.0,
+          "width": 2284913.0,
+          "height": 2643437.0,
+          "z_order": 5,
+          "image_id": "ColeDetermanFinal.pptx_slide_3_shape_5_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_6",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 680234.0,
+          "top": 1869994.0,
+          "width": 365125.0,
+          "height": 365125.0,
+          "z_order": 6
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_7",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 688587.0,
+          "top": 2995210.0,
+          "width": 286512.0,
+          "height": 286512.0,
+          "z_order": 7
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_8",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 6934515.0,
+          "top": 4325182.0,
+          "width": 1602125.0,
+          "height": 1406377.0,
+          "z_order": 8,
+          "image_id": "ColeDetermanFinal.pptx_slide_3_shape_8_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_9",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 8767409.0,
+          "top": 4100559.0,
+          "width": 1471253.0,
+          "height": 1343474.0,
+          "z_order": 9,
+          "image_id": "ColeDetermanFinal.pptx_slide_3_shape_9_img",
+          "alt_text": null
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_3_shape_10",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 689376.0,
+          "top": 4518357.0,
+          "width": 294867.0,
+          "height": 294867.0,
+          "z_order": 10
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_4",
+      "slide_index": 4,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_4_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Purpose",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Purpose",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_4_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 456723.0,
+          "top": 963599.0,
+          "width": 11278551.0,
+          "height": 5172789.0,
+          "z_order": 1,
+          "text": "Gain hands-on experience as a Solution Architect intern supporting multiple internal tools and initiatives\nContribute to improving tool usability, documentation, and integration across teams\nDevelop a deeper understanding of enterprise solution workflows and AI platforms\nDeliver tangible outputs that support ongoing KBR solution development efforts",
+          "paragraphs": [
+            {
+              "level": 1,
+              "bullet": "G",
+              "runs": [
+                {
+                  "text": "Gain hands-on experience as a Solution Architect intern supporting multiple internal tools and initiatives",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Contribute to improving tool usability, documentation, and integration across teams",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Develop a deeper understanding of enterprise solution workflows and AI platforms",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Deliver tangible outputs that support ongoing KBR solution development efforts",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_4_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_4_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_4_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "4",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_5",
+      "slide_index": 5,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_5_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Internship Timeline",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Internship Timeline",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_5_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_5_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "5",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_5_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_5_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 1567235.0,
+          "top": 855486.0,
+          "width": 8128000.0,
+          "height": 5418667.0,
+          "z_order": 4
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_6",
+      "slide_index": 6,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_6_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459146.0,
+          "top": 1784150.0,
+          "width": 4613598.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "Solution Continuum",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Solution Continuum",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_6_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_6_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_6_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "6",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_7",
+      "slide_index": 7,
+      "layout_name": "1_Three Column",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 473669.0,
+          "top": 1625895.0,
+          "width": 3570935.0,
+          "height": 4517729.0,
+          "z_order": 0,
+          "text": "Information existed across:\nPowerPoints\nSharePoint Sites\nTemplates & Documentation\nIndividual Files\n\nImpact:\nNo clear starting point\nDifficult for new Solution Architects\nLimited visibility into available resources",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Information existed across:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "P",
+              "runs": [
+                {
+                  "text": "PowerPoints",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "SharePoint Sites",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "T",
+              "runs": [
+                {
+                  "text": "Templates & Documentation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Individual Files",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Impact:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "N",
+              "runs": [
+                {
+                  "text": "No clear starting point",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "D",
+              "runs": [
+                {
+                  "text": "Difficult for new Solution Architects",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "L",
+              "runs": [
+                {
+                  "text": "Limited visibility into available resources",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4340994.0,
+          "top": 1625896.0,
+          "width": 3570934.0,
+          "height": 4517728.0,
+          "z_order": 1,
+          "text": "Designed an interactive Solution Continuum\nCreated initial concept using HTML/CSS/JavaScript\nTranslated design into SharePoint\nBuilt using organizational standards and web parts\nConnected lifecycle stages directly to resources",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Designed an interactive Solution Continuum",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Created initial concept using HTML/CSS/JavaScript",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "T",
+              "runs": [
+                {
+                  "text": "Translated design into SharePoint",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "B",
+              "runs": [
+                {
+                  "text": "Built using organizational standards and web parts",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "C",
+              "runs": [
+                {
+                  "text": "Connected lifecycle stages directly to resources",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 8174762.0,
+          "top": 1625895.0,
+          "width": 3570934.0,
+          "height": 4517727.0,
+          "z_order": 2,
+          "text": "Centralized knowledge hub\n15+ resources consolidated\nInteractive lifecycle navigation\nEasier discovery of templates and tools\nFaster onboarding and knowledge access",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Centralized knowledge hub",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "1",
+              "runs": [
+                {
+                  "text": "15+ resources consolidated",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Interactive lifecycle navigation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "E",
+              "runs": [
+                {
+                  "text": "Easier discovery of templates and tools",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "F",
+              "runs": [
+                {
+                  "text": "Faster onboarding and knowledge access",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 3,
+          "text": "Interactive Solution Continuum",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Interactive Solution Continuum",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "7",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 473669.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 6,
+          "text": "The Challenge",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "The Challenge",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 4340994.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 7,
+          "text": "My Approach",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "My Approach",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 8174762.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 8,
+          "text": "Outcome",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Outcome",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_7_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 9,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_8",
+      "slide_index": 8,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_8_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Solution Continuum",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Solution Continuum",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_8_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_8_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_8_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "8",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_8_shape_4",
+          "shape_type": "picture",
+          "placeholder_type": null,
+          "left": 0,
+          "top": 0,
+          "width": 12192000.0,
+          "height": 7097737.0,
+          "z_order": 4,
+          "image_id": "ColeDetermanFinal.pptx_slide_8_shape_4_img",
+          "alt_text": null
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_9",
+      "slide_index": 9,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_9_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459146.0,
+          "top": 1784150.0,
+          "width": 4613598.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "AI Orbit",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "AI Orbit",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_9_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_9_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_9_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "9",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_10",
+      "slide_index": 10,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_10_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "AI Orbit Process Overview",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "AI Orbit Process Overview",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_10_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_10_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_10_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "10",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_10_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 2216944.0,
+          "top": 963613.0,
+          "width": 7758112.0,
+          "height": 5172075.0,
+          "z_order": 4
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_11",
+      "slide_index": 11,
+      "layout_name": "Three Text Column",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 473669.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 0,
+          "text": "What is AI Orbit?",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "What is AI Orbit?",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 4340994.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 1,
+          "text": "My Contributions",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "My Contributions",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 8174762.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 2,
+          "text": "Key Takeaways",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Key Takeaways",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 467777.0,
+          "top": 1627463.0,
+          "width": 3570935.0,
+          "height": 4457453.0,
+          "z_order": 3,
+          "text": "Agentic AI platform designed to orchestrate work across:\nSoftware Development\nInfrastructure\nMLOps\nConnects specialized AI agents and tools using:\nMCP (Model Context Protocol)\nAgent-to-Agent (A2A) communication\nSupports coordination across local and cloud environments",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Agentic AI platform designed to orchestrate work across:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "S",
+              "runs": [
+                {
+                  "text": "Software Development",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "I",
+              "runs": [
+                {
+                  "text": "Infrastructure",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MLOps",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Connects specialized AI agents and tools using:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "M",
+              "runs": [
+                {
+                  "text": "MCP (Model Context Protocol)",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "bullet": "A",
+              "runs": [
+                {
+                  "text": "Agent-to-Agent (A2A) communication",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Supports coordination across local and cloud environments",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4335103.0,
+          "top": 1627463.0,
+          "width": 3570934.0,
+          "height": 4457453.0,
+          "z_order": 4,
+          "text": "Supported agent workflow development and testing with EIT Expert Agent and Network Security Agent\nUpdated onboarding instructions for new users and contributors",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Supported agent workflow development and testing with EIT Expert Agent and Network Security Agent",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Updated onboarding instructions for new users and contributors",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 8167554.0,
+          "top": 1627463.0,
+          "width": 3570934.0,
+          "height": 4457453.0,
+          "z_order": 5,
+          "text": "Learned how AI systems are designed, deployed, and governed\nEvaluated how architecture and model selection impact outcomes\nGained experience with production-oriented AI operations\nHelped support a platform focused on measurable business value",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Learned how AI systems are designed, deployed, and governed",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Evaluated how architecture and model selection impact outcomes",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Gained experience with production-oriented AI operations",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Helped support a platform focused on measurable business value",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 6,
+          "text": "AI Orbit: Agentic AI Platform",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "AI Orbit: Agentic AI Platform",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 7,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 8,
+          "text": "11",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_11_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 9,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_12",
+      "slide_index": 12,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_12_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459146.0,
+          "top": 1784150.0,
+          "width": 4613598.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "BoE Tool Documentation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "BoE Tool Documentation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_12_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_12_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_12_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "12",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_13",
+      "slide_index": 13,
+      "layout_name": "1_Three Column",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 473669.0,
+          "top": 1625895.0,
+          "width": 3570935.0,
+          "height": 4517729.0,
+          "z_order": 0,
+          "text": "Documentation no longer reflected current tool functionality\nUsers needed clearer guidance on both tool navigation and BoE workflows\nOnboarding new users required additional support",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Documentation no longer reflected current tool functionality",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Users needed clearer guidance on both tool navigation and BoE workflows",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Onboarding new users required additional support",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4340994.0,
+          "top": 1625896.0,
+          "width": 3570934.0,
+          "height": 4517728.0,
+          "z_order": 1,
+          "text": "Partnered directly with tool creator Brian Bateman\nConducted walkthrough sessions to understand current functionality\nUpdated and reorganized documentation for usability and accuracy\nCreated reference materials designed for both training and day-to-day use",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Partnered directly with tool creator Brian Bateman",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Conducted walkthrough sessions to understand current functionality",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Updated and reorganized documentation for usability and accuracy",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Created reference materials designed for both training and day-to-day use",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 8174762.0,
+          "top": 1625895.0,
+          "width": 3570934.0,
+          "height": 4517727.0,
+          "z_order": 2,
+          "text": "Improved user understanding of the BoE Tool\nSimplified onboarding for future users\nEstablished documentation aligned with the tool's current state\nIncreased accessibility of critical contracting knowledge",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Improved user understanding of the BoE Tool",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Simplified onboarding for future users",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Established documentation aligned with the tool's current state",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Increased accessibility of critical contracting knowledge",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 3,
+          "text": "BoE Tool Documentation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "BoE Tool Documentation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "13",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 473669.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 6,
+          "text": "The Challenge",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "The Challenge",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 4340994.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 7,
+          "text": "My Approach",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "My Approach",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 8174762.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 8,
+          "text": "Outcome",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Outcome",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_13_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 9,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_14",
+      "slide_index": 14,
+      "layout_name": "Chapter Break - Dark",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_14_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 459146.0,
+          "top": 1784150.0,
+          "width": 4613598.0,
+          "height": 1500187.0,
+          "z_order": 0,
+          "text": "Contract Analysis & Automation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Contract Analysis & Automation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_14_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_14_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_14_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "14",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_15",
+      "slide_index": 15,
+      "layout_name": "Comparison",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 478042.0,
+          "top": 2525085.0,
+          "width": 5519534.0,
+          "height": 3601395.0,
+          "z_order": 0,
+          "text": "Contract review and insight generation can be time-consuming and labor-intensive\nContract data stored in PowerPoint is difficult to search, analyze, and report on",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Contract review and insight generation can be time-consuming and labor-intensive",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Contract data stored in PowerPoint is difficult to search, analyze, and report on",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 6190130.0,
+          "top": 2525085.0,
+          "width": 5535186.0,
+          "height": 3601395.0,
+          "z_order": 1,
+          "text": "Automated extraction, sorting, and categorization of contract data\nStructured data output enables analysis through Power BI and other reporting tools\nReduced manual effort and improved accessibility of contract insights",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Automated extraction, sorting, and categorization of contract data",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Structured data output enables analysis through Power BI and other reporting tools",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Reduced manual effort and improved accessibility of contract insights",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 2,
+          "text": "Contract Analysis & Automation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Contract Analysis & Automation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "15",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 478040.0,
+          "top": 1681163.0,
+          "width": 5511297.0,
+          "height": 823912.0,
+          "z_order": 5,
+          "text": "The Problem:",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "The Problem:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 6196913.0,
+          "top": 1681163.0,
+          "width": 5517045.0,
+          "height": 823912.0,
+          "z_order": 6,
+          "text": "The Solution:",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "The Solution:",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_15_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 7,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_16",
+      "slide_index": 16,
+      "layout_name": "1_Three Column",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 467777.0,
+          "top": 1625896.0,
+          "width": 3570935.0,
+          "height": 4459021.0,
+          "z_order": 0,
+          "text": "Technology is only valuable when it solves a real business need.\nUnderstanding stakeholder requirements is just as important as implementation.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Technology is only valuable when it solves a real business need.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Understanding stakeholder requirements is just as important as implementation.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4335103.0,
+          "top": 1625896.0,
+          "width": 3570934.0,
+          "height": 4459021.0,
+          "z_order": 1,
+          "text": "Successful AI solutions require focused objectives and well-defined boundaries.\nAI Orbit showed how specialized agents can deliver reliable, business-focused outcomes.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Successful AI solutions require focused objectives and well-defined boundaries.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "AI Orbit showed how specialized agents can deliver reliable, business-focused outcomes.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 8167554.0,
+          "top": 1625896.0,
+          "width": 3570934.0,
+          "height": 4459021.0,
+          "z_order": 2,
+          "text": "Documentation, usability, and knowledge sharing are critical to long-term success.\nA solution only creates value if people understand and use it.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Documentation, usability, and knowledge sharing are critical to long-term success.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "A solution only creates value if people understand and use it.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 3,
+          "text": "Lessons Learned",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Lessons Learned",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "16",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 473669.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 6,
+          "text": "Solution Architecture is About Solving Business Problems",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Solution Architecture is About Solving Business Problems",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 4340994.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 7,
+          "text": "AI is Most Effective with Clear Purpose and Guardrails",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "AI is Most Effective with Clear Purpose and Guardrails",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 8174762.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 8,
+          "text": "Communication Drives Adoption",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": " Communication Drives Adoption",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 14.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_16_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 9,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_17",
+      "slide_index": 17,
+      "layout_name": "1_Three Column",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 467777.0,
+          "top": 1625896.0,
+          "width": 3570935.0,
+          "height": 4459021.0,
+          "z_order": 0,
+          "text": "Centralized solution architecture resources\nSimplified access to templates and documentation\nReduced time spent searching for information",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Centralized solution architecture resources",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Simplified access to templates and documentation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Reduced time spent searching for information",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 4335103.0,
+          "top": 1625896.0,
+          "width": 3570934.0,
+          "height": 4459021.0,
+          "z_order": 1,
+          "text": "Automated repetitive contract analysis tasks\nReduced manual data organization effort\nEnabled faster reporting and analysis",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Automated repetitive contract analysis tasks",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Reduced manual data organization effort",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Enabled faster reporting and analysis",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "OBJECT (7)",
+          "left": 8167554.0,
+          "top": 1625896.0,
+          "width": 3570934.0,
+          "height": 4459021.0,
+          "z_order": 2,
+          "text": "Contributed to AI Orbit agent ecosystem\nExpanded agent collection\nDemonstrated practical AI business applications",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Contributed to AI Orbit agent ecosystem",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Expanded agent collection",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Demonstrated practical AI business applications",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 3,
+          "text": "Business Impact",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Business Impact",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_4",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_5",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 5,
+          "text": "17",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_6",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 473669.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 6,
+          "text": "Improved Knowledge Accessibility",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Improved Knowledge Accessibility",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_7",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 4340994.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 7,
+          "text": "Increased Operational Efficiency",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Increased Operational Efficiency",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_8",
+          "shape_type": "placeholder",
+          "placeholder_type": "BODY (2)",
+          "left": 8174762.0,
+          "top": 983660.0,
+          "width": 2652042.0,
+          "height": 642236.0,
+          "z_order": 8,
+          "text": "Accelerated AI Adoption & Innovation",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Accelerated AI Adoption & Innovation",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": 18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_17_shape_9",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 9,
+          "text": "\u00a9 2026 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2026 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_18",
+      "slide_index": 18,
+      "layout_name": "Title and Content",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_18_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 456724.0,
+          "top": 39812.0,
+          "width": 10349022.0,
+          "height": 708763.0,
+          "z_order": 0,
+          "text": "Questions?",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Questions?",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_18_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "DATE (16)",
+          "left": 381003.0,
+          "top": 6381064.0,
+          "width": 1274802.0,
+          "height": 365125.0,
+          "z_order": 1,
+          "text": "\u00a9 2025 KBR, Inc.",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "\u00a9 2025 KBR, Inc.",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_18_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 1703169.0,
+          "top": 6381064.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_18_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "18",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide_id": "ColeDetermanFinal.pptx_slide_19",
+      "slide_index": 19,
+      "layout_name": "End Slide with Legal",
+      "notes": "",
+      "shapes": [
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_19_shape_0",
+          "shape_type": "placeholder",
+          "placeholder_type": "TITLE (1)",
+          "left": 468948.0,
+          "top": 1571105.0,
+          "width": 4493750.0,
+          "height": 1795550.0,
+          "z_order": 0,
+          "text": "Thank You",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "Thank You",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_19_shape_1",
+          "shape_type": "placeholder",
+          "placeholder_type": "PICTURE (18)",
+          "left": 3564366.0,
+          "top": -2.0,
+          "width": 8477739.0,
+          "height": 6858001.0,
+          "z_order": 1
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_19_shape_2",
+          "shape_type": "placeholder",
+          "placeholder_type": "FOOTER (15)",
+          "left": 8898665.0,
+          "top": 6407579.0,
+          "width": 1723764.0,
+          "height": 365125.0,
+          "z_order": 2,
+          "text": "KBR CONFIDENTIAL",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "KBR CONFIDENTIAL",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_19_shape_3",
+          "shape_type": "placeholder",
+          "placeholder_type": "SLIDE_NUMBER (13)",
+          "left": 11308256.0,
+          "top": 6381064.0,
+          "width": 548054.0,
+          "height": 365125.0,
+          "z_order": 3,
+          "text": "19",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": []
+            }
+          ]
+        },
+        {
+          "shape_id": "ColeDetermanFinal.pptx_slide_19_shape_4",
+          "shape_type": "unknown",
+          "placeholder_type": null,
+          "left": 419073.0,
+          "top": 6407579.0,
+          "width": 2837018.0,
+          "height": 365125.0,
+          "z_order": 4,
+          "text": "National Security Solutions Internship | 2025",
+          "paragraphs": [
+            {
+              "level": 0,
+              "bullet": null,
+              "runs": [
+                {
+                  "text": "National Security Solutions Internship | 2025",
+                  "bold": null,
+                  "italic": null,
+                  "font_size": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

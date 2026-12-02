@@ -1,0 +1,32 @@
+# =====================================================================
+# KG — .gitignore
+# Version the logic, configuration, and source data.
+# Do NOT version generated build artifacts / local runtime data.
+# =====================================================================
+
+# ---- Python runtime -------------------------------------------------
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ---- Generated build artifacts (data; regenerated from source) ------
+# knowledge_graph.json is emitted by engineer.py from the IR.
+# semantic_triplets/*.json is emitted by mapper.py from the IR.
+knowledge_graph.json
+semantic_triplets/
+*.bak
+
+# ---- Local Neo4j database volume (import_to_neo4j.py target) --------
+neo4j_data/
+
+# ---- Test / cache ---------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- OS / editor ----------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp

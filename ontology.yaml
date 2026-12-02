@@ -1,0 +1,55 @@
+entities:
+  - name: SlideShow
+    properties: [filename, title]
+  - name: Slide
+    properties: [slide_id, slide_number, layout_name, notes, content]
+  - name: Author
+    properties: [name, unique_id, author_source]
+  - name: Topic
+    properties: [name]
+  - name: Shape
+    properties: [shape_id, shape_type, placeholder_type, left, top, width, height, z_order]
+  - name: Image
+    properties: [image_id, alt_text]
+  - name: Chart
+    properties: [chart_type, data_table]
+  - name: Table
+    properties: [has_header, merged_cells, rows]
+  - name: TextBlock
+    properties: [level, bullet]
+  - name: Run
+    properties: [text, bold, italic, font_size]
+
+
+relations:
+  - name: CONTAINS
+    from: SlideShow
+    to: Slide
+  - name: AUTHORED_BY
+    from: Slide
+    to: Author
+  - name: DISCUSSES
+    from: Slide
+    to: Topic
+  - name: FOLLOWS
+    from: Slide
+    to: Slide
+  - name: CONTAINS_SHAPE
+    from: Slide
+    to: Shape
+  - name: CONTAINS_IMAGE
+    from: Slide
+    to: Image
+  - name: CONTAINS_CHART
+    from: Slide
+    to: Chart
+  - name: CONTAINS_TABLE
+    from: Slide
+    to: Table
+  - name: CONTAINS_TEXTBLOCK
+    from: Shape
+    to: TextBlock
+  - name: CONTAINS_RUN
+    from: TextBlock
+    to: Run
+
