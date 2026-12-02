@@ -19,9 +19,12 @@ semantic_triplets/
 
 # ---- Local Neo4j database volume (import_to_neo4j.py target) --------
 neo4j_data/
+runtime_data/
+docker-compose.local.yml
 
 # ---- Test / cache ---------------------------------------------------
 .pytest_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 

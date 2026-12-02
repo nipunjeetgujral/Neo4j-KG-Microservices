@@ -140,13 +140,17 @@ def main():
     except ImportError:
         sys.exit("The `neo4j` Python driver is required: pip install neo4j")
 
-    url = os.environ.get("NEO4J_URL", "bolt://localhost:7687")
-    user = os.environ.get("NEO4J_USER", "neo4j")
-    password = os.environ.get("NEO4J_PASSWORD", "")
+    from kg_core.config import load_config
+
+    cfg = load_config()
+    neo_cred = cfg.credentials["neo4j"]
+    url = os.environ.get("NEO4J_URL", cfg.neo4j.bolt_uri)
+    user = os.environ.get("NEO4J_USER", neo_cred.username)
+    password = os.environ.get("NEO4J_PASSWORD", neo_cred.password)
 
     driver = GraphDatabase.driver(url, auth=(user, password))
     try:
-        with driver.session() as s:
+        with driver.session(database=cfg.neo4j.database) as s:
             for q, params in queries:
                 s.run(q, params)
     finally:

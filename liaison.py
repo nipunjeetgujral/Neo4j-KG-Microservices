@@ -369,7 +369,42 @@ def main():
     parser.add_argument("--graph",
                         default=os.environ.get("KG_GRAPH_PATH", _default_graph_path()),
                         help="Path to knowledge_graph.json (env: KG_GRAPH_PATH)")
+    parser.add_argument("--chat", action="store_true",
+                        help="Chat interactively with the Local LLM + Neo4j microservice")
     args = parser.parse_args()
+
+    if args.chat:
+        import httpx
+        from kg_core.config import load_config
+
+        cfg = load_config()
+        cred = cfg.credentials["chat_service"]
+        chat_url = f"{cfg.services['chat'].base_url()}/api/chat"
+        session_id = None
+        print(f"--- Connected to KG Chat Microservice ({chat_url}) ---")
+        while True:
+            try:
+                q = input("\nAsk KG LLM (or 'exit'): ").strip()
+            except EOFError:
+                break
+            if not q or q.lower() == "exit":
+                break
+            try:
+                resp = httpx.post(
+                    chat_url,
+                    json={"message": q, "session_id": session_id},
+                    auth=(cred.username, cred.password),
+                    timeout=300.0,
+                )
+                resp.raise_for_status()
+                body = resp.json()
+            except (httpx.HTTPError, ValueError) as exc:
+                print(f"[Error]: Chat microservice request failed: {exc}")
+                continue
+            session_id = body.get("session_id")
+            print(f"\n[Cypher]: {body.get('cypher')}")
+            print(f"[Answer]: {body.get('answer')}")
+        return
 
     try:
         liaison = KnowledgeGraphLiaison(args.graph)

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kg-microservices"
+version = "2.0.0"
+description = "Ontology-driven Neo4j Knowledge Graph & Multi-Ollama Local LLM Microservices"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "test_liaison.py"]
+pythonpath = ["."]
+markers = [
+    "e2e: live Docker Compose end-to-end integration tests",
+]
+
+[tool.ruff]
+line-length = 108
+target-version = "py311"
+extend-exclude = ["venv", "neo4j_data", "runtime_data", "structured_ir", "semantic_triplets"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "S"]
+ignore = ["E501", "S101", "S104", "S105", "S106", "S110", "B008"]
+
+[tool.pyright]
+venvPath = "."
+venv = "venv"

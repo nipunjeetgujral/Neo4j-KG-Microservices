@@ -169,8 +169,11 @@ def extract_pptx_v2(pptx_path):
     }
 
 def main():
-    source_dir = "/home/mediumboi/Desktop/Finals_20260806/"
-    output_dir = "/home/mediumboi/Desktop/Agent Factory/KG/structured_ir"
+    from kg_core.config import load_config
+
+    cfg = load_config()
+    source_dir = cfg.volumes["pptx_source_dir"]
+    output_dir = cfg.volumes["structured_ir_dir"]
     os.makedirs(output_dir, exist_ok=True)
     files = [f for f in os.listdir(source_dir) if f.endswith('.pptx')]
     for filename in files:

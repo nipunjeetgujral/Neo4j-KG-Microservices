@@ -63,9 +63,11 @@ def build_graph(triplets_path, output_path):
     return len(G.nodes), len(G.edges)
 
 def main():
-    base_dir = "/home/mediumboi/Desktop/Agent Factory/KG"
-    triplets_path = os.path.join(base_dir, "semantic_triplets/all_triplets.json")
-    output_path = os.path.join(base_dir, "knowledge_graph.json")
+    from kg_core.config import load_config
+
+    cfg = load_config()
+    triplets_path = os.path.join(cfg.volumes["triplets_dir"], "all_triplets.json")
+    output_path = cfg.volumes["knowledge_graph_json"]
 
     print("Building Knowledge Graph...")
     nodes, edges = build_graph(triplets_path, output_path)

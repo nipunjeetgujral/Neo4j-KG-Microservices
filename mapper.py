@@ -225,10 +225,12 @@ def map_to_triplets(ir_data, ontology, used_ids):
     return triplets
 
 def main():
-    base_dir = "/home/mediumboi/Desktop/Agent Factory/KG"
-    ir_dir = os.path.join(base_dir, "structured_ir")
-    output_dir = os.path.join(base_dir, "semantic_triplets")
-    ontology_path = os.path.join(base_dir, "ontology.yaml")
+    from kg_core.config import load_config
+
+    cfg = load_config()
+    ir_dir = cfg.volumes["structured_ir_dir"]
+    output_dir = cfg.volumes["triplets_dir"]
+    ontology_path = cfg.volumes["ontology_file"]
 
     if not os.path.exists(output_dir):
         os.makedirs(output_dir)

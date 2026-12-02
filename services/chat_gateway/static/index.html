@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neo4j Knowledge Graph & Local LLM Studio</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #131a2e;
+      --panel-alt: #19233c;
+      --border: #273456;
+      --text: #e6ecff;
+      --muted: #93a3c7;
+      --accent: #4f8cff;
+      --accent-2: #2dd4bf;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      height: 100vh;
+      overflow: hidden;
+    }
+    aside {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      padding: 18px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    h1 { font-size: 1.05rem; margin: 0 0 4px 0; }
+    h2 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 8px 0; }
+    .card {
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.85rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      background: rgba(79, 140, 255, 0.18);
+      color: #9ec1ff;
+      margin: 2px 3px 2px 0;
+    }
+    .badge.ok { background: rgba(45, 212, 191, 0.18); color: var(--accent-2); }
+    .badge.down { background: rgba(248, 113, 113, 0.18); color: var(--danger); }
+    main {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      height: 100vh;
+      overflow: hidden;
+    }
+    header {
+      padding: 14px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--panel);
+    }
+    .tabs button {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      margin-right: 6px;
+    }
+    .tabs button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    #chat-view, #cypher-view, #ontology-view {
+      padding: 20px;
+      overflow-y: auto;
+    }
+    .hidden { display: none !important; }
+    .msg {
+      max-width: 860px;
+      margin-bottom: 16px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      line-height: 1.5;
+      border: 1px solid var(--border);
+    }
+    .msg.user { background: #1a2747; margin-left: auto; }
+    .msg.bot { background: var(--panel); }
+    pre {
+      background: #090d18;
+      border: 1px solid var(--border);
+      padding: 10px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.8rem;
+      color: #a5f3fc;
+    }
+    .composer {
+      padding: 14px 22px;
+      border-top: 1px solid var(--border);
+      background: var(--panel);
+      display: flex;
+      gap: 10px;
+    }
+    input, textarea, select {
+      background: #0b1020;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+    .composer input { flex: 1; }
+    button.primary {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: var(--panel-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <div>
+      <h1>Neo4j Knowledge Graph Studio</h1>
+      <div style="color: var(--muted); font-size: 0.8rem;">Ontology-Driven Local LLM Microservices</div>
+    </div>
+
+    <div class="card">
+      <h2>Local Ollama Instances (3x H100)</h2>
+      <div id="llm-status-list">Loading LLM cluster...</div>
+      <div style="margin-top: 10px;">
+        <label style="font-size: 0.78rem; color: var(--muted);">Chat Synthesis Instance</label>
+        <select id="chat-llm-select" style="width: 100%; margin-top: 4px;"></select>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Graph Telemetry</h2>
+      <div id="graph-summary">Loading Neo4j telemetry...</div>
+      <button class="secondary" style="margin-top: 10px; width: 100%;" onclick="triggerIngest()">Re-Sync / Ingest Graph</button>
+    </div>
+
+    <div class="card">
+      <h2>Sample Competency Prompts</h2>
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <button class="secondary" onclick="askSample('How many slide shows exist within the Knowledge Graph and who authored each one?')">Slide shows & authors</button>
+        <button class="secondary" onclick="askSample('Which slide shows discuss technology?')">Technology presentations</button>
+        <button class="secondary" onclick="askSample('Show the ordered slide agenda for Promyse Ferguson Final.pptx')">Slide agenda order</button>
+        <button class="secondary" onclick="askSample('Which slides contain tables or bold text runs?')">Tables & bold text</button>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div class="tabs">
+        <button id="tab-chat" class="active" onclick="switchTab('chat')">Chat with Graph LLM</button>
+        <button id="tab-cypher" onclick="switchTab('cypher')">Direct Cypher Console</button>
+        <button id="tab-ontology" onclick="switchTab('ontology')">Designated Ontology</button>
+      </div>
+      <div style="font-size: 0.8rem; color: var(--muted);" id="session-indicator"></div>
+    </header>
+
+    <section id="chat-view">
+      <div class="msg bot">
+        Ask any natural-language question about the presentations, authors, slides, topics, shapes, tables, images, or text formatting in the Neo4j Knowledge Graph. Every answer displays the exact ontology-validated Cypher query executed.
+      </div>
+    </section>
+
+    <section id="cypher-view" class="hidden">
+      <h2>Execute Validated Read-Only Cypher</h2>
+      <textarea id="cypher-input" rows="4" style="width: 100%;">MATCH (ss:SlideShow)-[:CONTAINS]->(s:Slide)-[:AUTHORED_BY]->(a:Author)
+RETURN DISTINCT ss.filename AS filename, count(DISTINCT s) AS slides, a.name AS author
+ORDER BY filename</textarea>
+      <div style="margin-top: 10px;">
+        <button class="primary" onclick="runDirectCypher()">Run Cypher</button>
+      </div>
+      <pre id="cypher-results" style="margin-top: 14px;">Results will appear here...</pre>
+    </section>
+
+    <section id="ontology-view" class="hidden">
+      <h2>Designated Ontology & Live Schema</h2>
+      <pre id="ontology-schema">Loading ontology...</pre>
+    </section>
+
+    <div class="composer" id="chat-composer">
+      <input id="chat-input" type="text" placeholder="Ask the local LLM about the Knowledge Graph..." onkeydown="if(event.key==='Enter') sendChat()" />
+      <button class="primary" onclick="sendChat()">Send</button>
+    </div>
+  </main>
+
+  <script>
+    const sessionId = "sess-" + Math.random().toString(36).slice(2, 10);
+    document.getElementById("session-indicator").textContent = "Session: " + sessionId;
+
+    function switchTab(tab) {
+      for (const name of ["chat", "cypher", "ontology"]) {
+        document.getElementById(name + "-view").classList.toggle("hidden", name !== tab);
+        document.getElementById("tab-" + name).classList.toggle("active", name === tab);
+      }
+      document.getElementById("chat-composer").classList.toggle("hidden", tab !== "chat");
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[s]));
+    }
+
+    async function safeJson(res) {
+      const text = await res.text();
+      try {
+        return JSON.parse(text);
+      } catch (_e) {
+        return { detail: text || ("HTTP " + res.status) };
+      }
+    }
+
+    async function refreshStatus() {
+      try {
+        const [llmRes, ovRes] = await Promise.all([
+          fetch("/api/llms"),
+          fetch("/api/graph/overview")
+        ]);
+        if (llmRes.ok) {
+          const llmData = await safeJson(llmRes);
+          const listEl = document.getElementById("llm-status-list");
+          const selectEl = document.getElementById("chat-llm-select");
+          listEl.innerHTML = "";
+          selectEl.innerHTML = "";
+          for (const [key, info] of Object.entries(llmData.llms || {})) {
+            const st = info.reachable ? '<span class="badge ok">online</span>' : '<span class="badge down">offline</span>';
+            listEl.innerHTML += `<div style="margin-bottom:8px;"><strong>${escapeHtml(key)}</strong> ${st}<br/><span style="color:var(--muted);font-size:0.76rem;">${escapeHtml(info.active_model)} • port ${escapeHtml(info.port)} • GPU ${escapeHtml(info.gpu_id)}</span></div>`;
+            const opt = document.createElement("option");
+            opt.value = key;
+            opt.textContent = `${key} (${info.active_model} @ :${info.port})`;
+            if (key === "chat") opt.selected = true;
+            selectEl.appendChild(opt);
+          }
+        }
+        if (ovRes.ok) {
+          const ovData = await safeJson(ovRes);
+          const ov = ovData.overview || {};
+          document.getElementById("ontology-schema").textContent = ovData.prompt_schema || "";
+          let badges = "";
+          for (const [lbl, cnt] of Object.entries(ov.label_counts || {})) {
+            badges += `<span class="badge">${escapeHtml(lbl)}: ${escapeHtml(cnt)}</span>`;
+          }
+          document.getElementById("graph-summary").innerHTML =
+            `<div><strong>${escapeHtml(ov.total_nodes ?? 0)}</strong> nodes • <strong>${escapeHtml(ov.total_relationships ?? 0)}</strong> edges</div><div style="margin-top:6px;">${badges}</div>`;
+        }
+      } catch (err) {
+        console.error(err);
+      }
+    }
+
+    function appendMessage(role, html) {
+      const view = document.getElementById("chat-view");
+      const div = document.createElement("div");
+      div.className = "msg " + role;
+      div.innerHTML = html;
+      view.appendChild(div);
+      view.scrollTop = view.scrollHeight;
+      return div;
+    }
+
+    async function sendChat() {
+      const input = document.getElementById("chat-input");
+      const msg = input.value.trim();
+      if (!msg) return;
+      input.value = "";
+      appendMessage("user", escapeHtml(msg));
+      const pending = appendMessage("bot", "Generating Cypher & querying Neo4j...");
+      const chatKey = document.getElementById("chat-llm-select").value || "chat";
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: msg, session_id: sessionId, chat_llm_key: chatKey })
+        });
+        const data = await safeJson(res);
+        if (!res.ok) {
+          pending.innerHTML = `<span style="color:var(--danger);">Error: ${escapeHtml(JSON.stringify(data))}</span>`;
+          return;
+        }
+        pending.innerHTML = `
+          <div>${escapeHtml(data.answer).replace(/\n/g, "<br/>")}</div>
+          <details style="margin-top:10px;">
+            <summary style="cursor:pointer;color:var(--accent-2);font-size:0.8rem;">
+              Executed Cypher & Neo4j Evidence (${(data.records || []).length} rows)
+            </summary>
+            <pre>${escapeHtml(data.cypher)}</pre>
+            <pre>${escapeHtml(JSON.stringify((data.records || []).slice(0, 15), null, 2))}</pre>
+          </details>
+        `;
+      } catch (err) {
+        pending.innerHTML = `<span style="color:var(--danger);">Request failed: ${escapeHtml(err)}</span>`;
+      }
+    }
+
+    function askSample(q) {
+      switchTab("chat");
+      document.getElementById("chat-input").value = q;
+      sendChat();
+    }
+
+    async function runDirectCypher() {
+      const cypher = document.getElementById("cypher-input").value;
+      const out = document.getElementById("cypher-results");
+      out.textContent = "Running...";
+      try {
+        const res = await fetch("/api/graph/cypher", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ cypher })
+        });
+        out.textContent = JSON.stringify(await safeJson(res), null, 2);
+      } catch (err) {
+        out.textContent = "Request failed: " + String(err);
+      }
+    }
+
+    async function triggerIngest() {
+      try {
+        const res = await fetch("/api/graph/ingest", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ extract_pptx: false })
+        });
+        await safeJson(res);
+        await refreshStatus();
+      } catch (err) {
+        console.error(err);
+      }
+    }
+
+    refreshStatus();
+  </script>
+</body>
+</html>

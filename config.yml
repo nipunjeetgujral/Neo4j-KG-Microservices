@@ -1,0 +1,100 @@
+# Singular Microservice Architecture Configuration (Single Source of Truth)
+# Modifying LLMs, credentials, ports, GPU assignments, or data volume paths here
+# governs all microservices at runtime and via `python -m kg_core.config sync`.
+
+project:
+  name: kg-microservices
+  network_name: kg_microservice_net
+
+hardware:
+  gpu_enabled: true
+  gpu_count: 3
+  gpu_model: "NVIDIA H100"
+
+credentials:
+  neo4j:
+    username: canope
+    password: rainmaker
+  ingestion_service:
+    username: canope
+    password: rainmaker
+  cypher_service:
+    username: canope
+    password: rainmaker
+  chat_service:
+    username: canope
+    password: rainmaker
+  web_ui:
+    username: canope
+    password: rainmaker
+
+neo4j:
+  service_name: kg-neo4j
+  image: neo4j:community
+  host: kg-neo4j
+  http_port: 7480
+  bolt_port: 7690
+  database: neo4j
+
+# Each local LLM runs inside its own dedicated Ollama container instance,
+# bound to a strictly unique port and dedicated H100 GPU.
+llms:
+  cypher:
+    role: "Cypher Query Generator"
+    model: "nemotron-3-nano:30b"
+    service_name: ollama-cypher
+    image: ollama/ollama:latest
+    host: ollama-cypher
+    port: 11440
+    gpu_id: "0"
+    temperature: 0.0
+    volume_key: ollama_cypher_dir
+  chat:
+    role: "Knowledge Graph Chat Liaison"
+    model: "gemma4:31b"
+    service_name: ollama-chat
+    image: ollama/ollama:latest
+    host: ollama-chat
+    port: 11441
+    gpu_id: "1"
+    temperature: 0.2
+    volume_key: ollama_chat_dir
+  semantic:
+    role: "Semantic Topic & Query Validator"
+    model: "gemma4:12B"
+    service_name: ollama-semantic
+    image: ollama/ollama:latest
+    host: ollama-semantic
+    port: 11442
+    gpu_id: "2"
+    temperature: 0.1
+    volume_key: ollama_semantic_dir
+
+services:
+  ingestion:
+    service_name: ingestion-service
+    host: ingestion-service
+    port: 8101
+  cypher:
+    service_name: cypher-service
+    host: cypher-service
+    port: 8102
+  chat:
+    service_name: chat-service
+    host: chat-service
+    port: 8103
+  web_ui:
+    service_name: web-ui
+    host: web-ui
+    port: 8180
+
+volumes:
+  pptx_source_dir: "/home/mediumboi/Desktop/Finals_20260806"
+  ontology_file: "/home/mediumboi/Desktop/Agent Factory/KG/ontology.yaml"
+  structured_ir_dir: "/home/mediumboi/Desktop/Agent Factory/KG/structured_ir"
+  triplets_dir: "/home/mediumboi/Desktop/Agent Factory/KG/semantic_triplets"
+  knowledge_graph_json: "/home/mediumboi/Desktop/Agent Factory/KG/knowledge_graph.json"
+  neo4j_data_dir: "/home/mediumboi/Desktop/Agent Factory/KG/runtime_data/neo4j"
+  ollama_cypher_dir: "/home/mediumboi/Desktop/Agent Factory/KG/runtime_data/ollama_cypher"
+  ollama_chat_dir: "/home/mediumboi/Desktop/Agent Factory/KG/runtime_data/ollama_chat"
+  ollama_semantic_dir: "/home/mediumboi/Desktop/Agent Factory/KG/runtime_data/ollama_semantic"

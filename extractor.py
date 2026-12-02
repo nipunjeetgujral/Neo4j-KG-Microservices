@@ -57,8 +57,11 @@ def extract_pptx_data(pptx_path):
     }
 
 def main():
-    source_dir = "/home/mediumboi/Desktop/Finals_20260806/"
-    output_dir = "/home/mediumboi/Desktop/Agent Factory/KG/structured_ir"
+    from kg_core.config import load_config
+
+    cfg = load_config()
+    source_dir = cfg.volumes["pptx_source_dir"]
+    output_dir = cfg.volumes["structured_ir_dir"]
     
     if not os.path.exists(output_dir):
         os.makedirs(output_dir)

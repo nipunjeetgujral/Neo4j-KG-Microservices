@@ -1,0 +1,171 @@
+# Standalone CI Compose topology (CPU-only runners, repo-relative volume paths,
+# 3 isolated Ollama-compatible HTTP instances on ports 11440, 11441, 11442).
+services:
+  kg-neo4j:
+    image: neo4j:community
+    container_name: kg-neo4j
+    entrypoint: ["/bin/bash", "/custom-entrypoint.sh"]
+    ports:
+      - "7480:7474"
+      - "7690:7687"
+    environment:
+      - NEO4J_AUTH=neo4j/rainmaker
+      - KG_NEO4J_APP_USER=canope
+      - KG_NEO4J_APP_PASSWORD=rainmaker
+    volumes:
+      - ./runtime_data/ci_neo4j:/data
+      - ./services/neo4j_bootstrap/entrypoint_with_user.sh:/custom-entrypoint.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u canope -p rainmaker 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 15
+      start_period: 60s
+    networks:
+      - kg_microservice_net
+
+  ollama-cypher:
+    build:
+      context: .
+      dockerfile: services/mock_ollama/Dockerfile
+    container_name: ollama-cypher
+    ports:
+      - "11440:11440"
+    environment:
+      - MOCK_PORT=11440
+      - MOCK_LLM_ROLE=cypher
+      - MOCK_MODEL_NAME=nemotron-3-nano:30b
+    networks:
+      - kg_microservice_net
+
+  ollama-chat:
+    build:
+      context: .
+      dockerfile: services/mock_ollama/Dockerfile
+    container_name: ollama-chat
+    ports:
+      - "11441:11441"
+    environment:
+      - MOCK_PORT=11441
+      - MOCK_LLM_ROLE=chat
+      - MOCK_MODEL_NAME=gemma4:31b
+    networks:
+      - kg_microservice_net
+
+  ollama-semantic:
+    build:
+      context: .
+      dockerfile: services/mock_ollama/Dockerfile
+    container_name: ollama-semantic
+    ports:
+      - "11442:11442"
+    environment:
+      - MOCK_PORT=11442
+      - MOCK_LLM_ROLE=semantic
+      - MOCK_MODEL_NAME=gemma4:12B
+    networks:
+      - kg_microservice_net
+
+  ingestion-service:
+    build:
+      context: .
+      dockerfile: services/ingestion_service/Dockerfile
+    container_name: ingestion-service
+    ports:
+      - "8101:8101"
+    environment:
+      - KG_IN_DOCKER=1
+      - KG_CONFIG_PATH=/app/config.yml
+      - KG_ONTOLOGY_PATH=/data/ontology.yaml
+      - KG_PPTX_SOURCE_DIR=/data/pptx
+      - KG_STRUCTURED_IR_DIR=/data/structured_ir
+      - KG_TRIPLETS_DIR=/data/semantic_triplets
+      - KG_GRAPH_JSON_PATH=/data/semantic_triplets/knowledge_graph.json
+    volumes:
+      - ./config.yml:/app/config.yml:ro
+      - ./ontology.yaml:/data/ontology.yaml:ro
+      - ./structured_ir:/data/structured_ir
+      - ./runtime_data/ci_triplets:/data/semantic_triplets
+    depends_on:
+      kg-neo4j:
+        condition: service_started
+      ollama-cypher:
+        condition: service_started
+      ollama-chat:
+        condition: service_started
+      ollama-semantic:
+        condition: service_started
+    networks:
+      - kg_microservice_net
+
+  cypher-service:
+    build:
+      context: .
+      dockerfile: services/cypher_service/Dockerfile
+    container_name: cypher-service
+    ports:
+      - "8102:8102"
+    environment:
+      - KG_IN_DOCKER=1
+      - KG_CONFIG_PATH=/app/config.yml
+      - KG_ONTOLOGY_PATH=/data/ontology.yaml
+    volumes:
+      - ./config.yml:/app/config.yml:ro
+      - ./ontology.yaml:/data/ontology.yaml:ro
+    depends_on:
+      kg-neo4j:
+        condition: service_started
+      ollama-cypher:
+        condition: service_started
+    networks:
+      - kg_microservice_net
+
+  chat-service:
+    build:
+      context: .
+      dockerfile: services/chat_gateway/Dockerfile
+    container_name: chat-service
+    command: ["uvicorn", "services.chat_gateway.app:create_chat_api_app", "--factory", "--host", "0.0.0.0", "--port", "8103"]
+    ports:
+      - "8103:8103"
+    environment:
+      - KG_IN_DOCKER=1
+      - KG_CONFIG_PATH=/app/config.yml
+      - KG_ONTOLOGY_PATH=/data/ontology.yaml
+    volumes:
+      - ./config.yml:/app/config.yml:ro
+      - ./ontology.yaml:/data/ontology.yaml:ro
+    depends_on:
+      cypher-service:
+        condition: service_started
+      ingestion-service:
+        condition: service_started
+      ollama-chat:
+        condition: service_started
+    networks:
+      - kg_microservice_net
+
+  web-ui:
+    build:
+      context: .
+      dockerfile: services/chat_gateway/Dockerfile
+    container_name: web-ui
+    command: ["uvicorn", "services.chat_gateway.app:create_web_ui_app", "--factory", "--host", "0.0.0.0", "--port", "8180"]
+    ports:
+      - "8180:8180"
+    environment:
+      - KG_IN_DOCKER=1
+      - KG_CONFIG_PATH=/app/config.yml
+      - KG_ONTOLOGY_PATH=/data/ontology.yaml
+    volumes:
+      - ./config.yml:/app/config.yml:ro
+      - ./ontology.yaml:/data/ontology.yaml:ro
+    depends_on:
+      chat-service:
+        condition: service_started
+    networks:
+      - kg_microservice_net
+
+networks:
+  kg_microservice_net:
+    driver: bridge

@@ -1,0 +1,212 @@
+# AUTO-GENERATED FROM config.yml (`python -m kg_core.config sync`)
+# Non-overlapping port allocations (avoids host 7474/7687/11434/18434):
+#   kg-neo4j.http_port=7480, kg-neo4j.bolt_port=7690, llms.cypher.port=11440, llms.chat.port=11441, llms.semantic.port=11442, services.ingestion.port=8101, services.cypher.port=8102, services.chat.port=8103, services.web_ui.port=8180
+
+services:
+  kg-neo4j:
+    image: neo4j:community
+    container_name: kg-neo4j
+    entrypoint:
+    - /bin/bash
+    - /custom-entrypoint.sh
+    ports:
+    - 7480:7474
+    - 7690:7687
+    environment:
+    - NEO4J_AUTH=neo4j/rainmaker
+    - KG_NEO4J_APP_USER=canope
+    - KG_NEO4J_APP_PASSWORD=rainmaker
+    volumes:
+    - /home/mediumboi/Desktop/Agent Factory/KG/runtime_data/neo4j:/data
+    - ./services/neo4j_bootstrap/entrypoint_with_user.sh:/custom-entrypoint.sh:ro
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - cypher-shell -u 'canope' -p 'rainmaker' 'RETURN 1' || exit 1
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+  ollama-cypher:
+    image: ollama/ollama:latest
+    container_name: ollama-cypher
+    ports:
+    - 11440:11440
+    environment:
+    - OLLAMA_HOST=0.0.0.0:11440
+    - NVIDIA_VISIBLE_DEVICES=0
+    volumes:
+    - /home/mediumboi/Desktop/Agent Factory/KG/runtime_data/ollama_cypher:/root/.ollama
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+          - driver: nvidia
+            device_ids:
+            - '0'
+            capabilities:
+            - gpu
+  ollama-chat:
+    image: ollama/ollama:latest
+    container_name: ollama-chat
+    ports:
+    - 11441:11441
+    environment:
+    - OLLAMA_HOST=0.0.0.0:11441
+    - NVIDIA_VISIBLE_DEVICES=1
+    volumes:
+    - /home/mediumboi/Desktop/Agent Factory/KG/runtime_data/ollama_chat:/root/.ollama
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+          - driver: nvidia
+            device_ids:
+            - '1'
+            capabilities:
+            - gpu
+  ollama-semantic:
+    image: ollama/ollama:latest
+    container_name: ollama-semantic
+    ports:
+    - 11442:11442
+    environment:
+    - OLLAMA_HOST=0.0.0.0:11442
+    - NVIDIA_VISIBLE_DEVICES=2
+    volumes:
+    - /home/mediumboi/Desktop/Agent Factory/KG/runtime_data/ollama_semantic:/root/.ollama
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+          - driver: nvidia
+            device_ids:
+            - '2'
+            capabilities:
+            - gpu
+  ingestion-service:
+    build:
+      context: .
+      dockerfile: services/ingestion_service/Dockerfile
+    container_name: ingestion-service
+    ports:
+    - 8101:8101
+    environment:
+    - KG_IN_DOCKER=1
+    - KG_CONFIG_PATH=/app/config.yml
+    - KG_ONTOLOGY_PATH=/data/ontology.yaml
+    - KG_PPTX_SOURCE_DIR=/data/pptx
+    - KG_STRUCTURED_IR_DIR=/data/structured_ir
+    - KG_TRIPLETS_DIR=/data/semantic_triplets
+    - KG_GRAPH_JSON_PATH=/data/semantic_triplets/knowledge_graph.json
+    volumes:
+    - ./config.yml:/app/config.yml:ro
+    - /home/mediumboi/Desktop/Agent Factory/KG/ontology.yaml:/data/ontology.yaml:ro
+    - /home/mediumboi/Desktop/Finals_20260806:/data/pptx:ro
+    - /home/mediumboi/Desktop/Agent Factory/KG/structured_ir:/data/structured_ir
+    - /home/mediumboi/Desktop/Agent Factory/KG/semantic_triplets:/data/semantic_triplets
+    depends_on:
+      kg-neo4j:
+        condition: service_started
+      ollama-cypher: &id001
+        condition: service_started
+      ollama-chat: &id002
+        condition: service_started
+      ollama-semantic: &id003
+        condition: service_started
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+  cypher-service:
+    build:
+      context: .
+      dockerfile: services/cypher_service/Dockerfile
+    container_name: cypher-service
+    ports:
+    - 8102:8102
+    environment: &id004
+    - KG_IN_DOCKER=1
+    - KG_CONFIG_PATH=/app/config.yml
+    - KG_ONTOLOGY_PATH=/data/ontology.yaml
+    volumes:
+    - ./config.yml:/app/config.yml:ro
+    - /home/mediumboi/Desktop/Agent Factory/KG/ontology.yaml:/data/ontology.yaml:ro
+    depends_on:
+      kg-neo4j:
+        condition: service_started
+      ollama-cypher: *id001
+      ollama-chat: *id002
+      ollama-semantic: *id003
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+  chat-service:
+    build:
+      context: .
+      dockerfile: services/chat_gateway/Dockerfile
+    container_name: chat-service
+    command:
+    - uvicorn
+    - services.chat_gateway.app:create_chat_api_app
+    - --factory
+    - --host
+    - 0.0.0.0
+    - --port
+    - '8103'
+    ports:
+    - 8103:8103
+    environment: *id004
+    volumes:
+    - ./config.yml:/app/config.yml:ro
+    - /home/mediumboi/Desktop/Agent Factory/KG/ontology.yaml:/data/ontology.yaml:ro
+    depends_on:
+      cypher-service:
+        condition: service_started
+      ingestion-service:
+        condition: service_started
+      ollama-cypher: *id001
+      ollama-chat: *id002
+      ollama-semantic: *id003
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+  web-ui:
+    build:
+      context: .
+      dockerfile: services/chat_gateway/Dockerfile
+    container_name: web-ui
+    command:
+    - uvicorn
+    - services.chat_gateway.app:create_web_ui_app
+    - --factory
+    - --host
+    - 0.0.0.0
+    - --port
+    - '8180'
+    ports:
+    - 8180:8180
+    environment: *id004
+    volumes:
+    - ./config.yml:/app/config.yml:ro
+    - /home/mediumboi/Desktop/Agent Factory/KG/ontology.yaml:/data/ontology.yaml:ro
+    depends_on:
+      chat-service:
+        condition: service_started
+    networks:
+    - kg_microservice_net
+    restart: unless-stopped
+networks:
+  kg_microservice_net:
+    driver: bridge
